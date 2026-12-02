@@ -1,0 +1,383 @@
+{
+  "nodes": [
+    "TNF",
+    "IL1B",
+    "IL6",
+    "IL10",
+    "IL17A",
+    "IFNG",
+    "CXCL8",
+    "IL4",
+    "IL13",
+    "IL23",
+    "IL12",
+    "IL5",
+    "TSLP",
+    "IL2",
+    "IFNA"
+  ],
+  "stimulation": [
+    {
+      "source": "TNF",
+      "target": "IL6",
+      "weight": 0.58
+    },
+    {
+      "source": "TNF",
+      "target": "IL1B",
+      "weight": 0.22
+    },
+    {
+      "source": "TNF",
+      "target": "CXCL8",
+      "weight": 0.34
+    },
+    {
+      "source": "TNF",
+      "target": "IL17A",
+      "weight": 0.14
+    },
+    {
+      "source": "IL1B",
+      "target": "IL6",
+      "weight": 0.55
+    },
+    {
+      "source": "IL1B",
+      "target": "CXCL8",
+      "weight": 0.28
+    },
+    {
+      "source": "IL1B",
+      "target": "TNF",
+      "weight": 0.12
+    },
+    {
+      "source": "IL6",
+      "target": "IL10",
+      "weight": 0.16
+    },
+    {
+      "source": "IL6",
+      "target": "IL17A",
+      "weight": 0.1
+    },
+    {
+      "source": "IL6",
+      "target": "CXCL8",
+      "weight": 0.12
+    },
+    {
+      "source": "IL23",
+      "target": "IL17A",
+      "weight": 0.7
+    },
+    {
+      "source": "IL12",
+      "target": "IFNG",
+      "weight": 0.42
+    },
+    {
+      "source": "IL17A",
+      "target": "CXCL8",
+      "weight": 0.32
+    },
+    {
+      "source": "IL17A",
+      "target": "IL6",
+      "weight": 0.18
+    },
+    {
+      "source": "IL17A",
+      "target": "TNF",
+      "weight": 0.1
+    },
+    {
+      "source": "IFNG",
+      "target": "TNF",
+      "weight": 0.14
+    },
+    {
+      "source": "IFNG",
+      "target": "CXCL8",
+      "weight": 0.12
+    },
+    {
+      "source": "IFNG",
+      "target": "IL12",
+      "weight": 0.08
+    },
+    {
+      "source": "IL4",
+      "target": "IL13",
+      "weight": 0.12
+    },
+    {
+      "source": "IL13",
+      "target": "CXCL8",
+      "weight": 0.08
+    },
+    {
+      "source": "TSLP",
+      "target": "IL4",
+      "weight": 0.46
+    },
+    {
+      "source": "TSLP",
+      "target": "IL13",
+      "weight": 0.46
+    },
+    {
+      "source": "TSLP",
+      "target": "IL5",
+      "weight": 0.4
+    },
+    {
+      "source": "IL10",
+      "target": "TNF",
+      "weight": -0.22
+    },
+    {
+      "source": "IL10",
+      "target": "IL6",
+      "weight": -0.16
+    },
+    {
+      "source": "IL10",
+      "target": "IL1B",
+      "weight": -0.16
+    },
+    {
+      "source": "IFNA",
+      "target": "IL6",
+      "weight": 0.1
+    },
+    {
+      "source": "IFNA",
+      "target": "CXCL8",
+      "weight": 0.08
+    }
+  ],
+  "contexts": {
+    "ra": {
+      "TNF": 3.0,
+      "IL1B": 2.2,
+      "IL6": 4.0,
+      "IL17A": 1.8,
+      "IL23": 1.6,
+      "IFNG": 1.5,
+      "CXCL8": 2.0,
+      "IL10": 1.3
+    },
+    "psa": {
+      "TNF": 2.4,
+      "IL17A": 2.8,
+      "IL23": 2.6,
+      "IL6": 2.2,
+      "IL12": 1.6,
+      "CXCL8": 1.8
+    },
+    "psoriasis": {
+      "IL17A": 1.15,
+      "IL23": 4.2,
+      "IL12": 2.2,
+      "TNF": 2.1,
+      "IFNG": 1.7,
+      "IL6": 1.6,
+      "CXCL8": 1.9
+    },
+    "ibd": {
+      "TNF": 2.9,
+      "IL23": 2.7,
+      "IL12": 2.1,
+      "IFNG": 2.3,
+      "IL17A": 2.0,
+      "IL6": 1.9,
+      "IL1B": 1.7
+    },
+    "asthma": {
+      "IL4": 1.25,
+      "IL13": 1.25,
+      "IL5": 1.2,
+      "TSLP": 3.6,
+      "CXCL8": 1.7,
+      "IL6": 1.3
+    },
+    "ad": {
+      "IL4": 3.3,
+      "IL13": 3.6,
+      "TSLP": 2.4,
+      "IL5": 1.5,
+      "IL6": 1.2
+    },
+    "sle": {
+      "IFNA": 3.2,
+      "IL6": 2.1,
+      "TNF": 1.7,
+      "IFNG": 1.8,
+      "CXCL8": 1.5
+    },
+    "caps": {
+      "IL1B": 4.6,
+      "IL6": 2.6,
+      "TNF": 1.5,
+      "CXCL8": 1.8
+    },
+    "covid": {
+      "IL6": 5.6,
+      "CXCL8": 2.9,
+      "TNF": 2.3,
+      "IL1B": 2.1,
+      "IL10": 1.9,
+      "IFNG": 1.7
+    },
+    "prior_mi": {
+      "IL1B": 2.8,
+      "IL6": 1.4,
+      "TNF": 1.5,
+      "CXCL8": 1.4
+    },
+    "transplant": {
+      "IL2": 2.6,
+      "IFNG": 1.9,
+      "TNF": 1.6
+    },
+    "hlh": {
+      "IFNG": 6.0,
+      "IL6": 3.6,
+      "TNF": 2.6,
+      "CXCL8": 2.2
+    },
+    "mf": {
+      "IL6": 2.3,
+      "TNF": 1.7,
+      "IFNG": 1.5,
+      "CXCL8": 1.4
+    },
+    "crs": {
+      "IFNG": 4.8,
+      "IL6": 7.5,
+      "TNF": 3.8,
+      "IL1B": 2.8,
+      "CXCL8": 3.2
+    },
+    "castleman": {
+      "IL6": 5.0,
+      "TNF": 1.4,
+      "CXCL8": 1.6
+    },
+    "sjia": {
+      "IL1B": 3.2,
+      "IL6": 4.2,
+      "TNF": 1.8
+    }
+  },
+  "context_labels": {
+    "ra": {
+      "fa": "آرتریت روماتوئید",
+      "en": "Rheumatoid arthritis"
+    },
+    "psa": {
+      "fa": "آرتریت پسوریاتیک",
+      "en": "Psoriatic arthritis"
+    },
+    "psoriasis": {
+      "fa": "پسوریازیس",
+      "en": "Psoriasis"
+    },
+    "ibd": {
+      "fa": "بیماری التهابی روده",
+      "en": "Inflammatory bowel disease"
+    },
+    "asthma": {
+      "fa": "آسم",
+      "en": "Asthma"
+    },
+    "ad": {
+      "fa": "درماتیت آتوپیک",
+      "en": "Atopic dermatitis"
+    },
+    "sle": {
+      "fa": "لوپوس اریتماتوز سیستمیک",
+      "en": "Systemic lupus erythematosus"
+    },
+    "caps": {
+      "fa": "سندرم‌های دوره‌ای کرایوپایرین",
+      "en": "Cryopyrin-associated periodic syndromes"
+    },
+    "covid": {
+      "fa": "کووید نیازمند اکسیژن",
+      "en": "Oxygen-requiring COVID-19"
+    },
+    "prior_mi": {
+      "fa": "پس از انفارکتوس",
+      "en": "Prior myocardial infarction"
+    },
+    "transplant": {
+      "fa": "پیوند",
+      "en": "Transplantation"
+    },
+    "hlh": {
+      "fa": "لنفوهیستیوسیتوز هموفاگوسیتیک",
+      "en": "Hemophagocytic lymphohistiocytosis"
+    },
+    "mf": {
+      "fa": "میلوفیبروز",
+      "en": "Myelofibrosis"
+    },
+    "crs": {
+      "fa": "سندرم آزادسازی سیتوکین",
+      "en": "Cytokine release syndrome"
+    },
+    "castleman": {
+      "fa": "بیماری کسلمن",
+      "en": "Castleman disease"
+    },
+    "sjia": {
+      "fa": "آرتریت ایدیوپاتیک جوانان سیستمیک",
+      "en": "Systemic juvenile idiopathic arthritis"
+    }
+  },
+  "pathways": [
+    {
+      "id": "hsa04060",
+      "name": "Cytokine-cytokine receptor interaction"
+    },
+    {
+      "id": "hsa04630",
+      "name": "JAK-STAT signaling pathway"
+    },
+    {
+      "id": "hsa04668",
+      "name": "TNF signaling pathway"
+    },
+    {
+      "id": "hsa04064",
+      "name": "NF-kappa B signaling pathway"
+    },
+    {
+      "id": "hsa04657",
+      "name": "IL-17 signaling pathway"
+    },
+    {
+      "id": "hsa05323",
+      "name": "Rheumatoid arthritis"
+    },
+    {
+      "id": "hsa04659",
+      "name": "Th17 cell differentiation"
+    },
+    {
+      "id": "hsa04658",
+      "name": "Th1 and Th2 cell differentiation"
+    },
+    {
+      "id": "hsa05321",
+      "name": "Inflammatory bowel disease"
+    },
+    {
+      "id": "hsa05310",
+      "name": "Asthma"
+    }
+  ]
+}

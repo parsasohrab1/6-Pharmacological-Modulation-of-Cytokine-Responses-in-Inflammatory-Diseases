@@ -1,0 +1,365 @@
+{
+  "gates": {
+    "landmark_accuracy": true,
+    "novel_accuracy": true,
+    "landmark_n": true,
+    "novel_n": true,
+    "leave_one_out": true,
+    "drugs": true,
+    "drugbank": true,
+    "nodes": true,
+    "pathways": true,
+    "pmids": true,
+    "synthetic_n": true,
+    "synthetic_bands": true,
+    "engine_ignores_labels": true,
+    "passes_acceptance": true
+  },
+  "passed": true,
+  "benchmark": {
+    "accuracy": 1.0,
+    "passes_acceptance": true,
+    "acceptance_threshold": {
+      "landmark": 0.65,
+      "novel": 0.65
+    },
+    "splits": {
+      "landmark": {
+        "n": 10,
+        "accuracy": 1.0,
+        "misses": []
+      },
+      "novel": {
+        "n": 16,
+        "accuracy": 1.0,
+        "misses": []
+      }
+    },
+    "leave_one_out": [
+      {
+        "id": "tc-z-il6-signal",
+        "hidden_edges": [
+          "tocilizumab:IL6:direct_receptor"
+        ],
+        "hidden_drugs": [],
+        "full_band": "high",
+        "loo_band": "low",
+        "dropped": true
+      },
+      {
+        "id": "ada-il6",
+        "hidden_edges": [
+          "adalimumab:TNF:direct_ligand"
+        ],
+        "hidden_drugs": [],
+        "full_band": "high",
+        "loo_band": "low",
+        "dropped": true
+      },
+      {
+        "id": "uste-il17",
+        "hidden_edges": [
+          "ustekinumab:IL23:direct_ligand"
+        ],
+        "hidden_drugs": [],
+        "full_band": "high",
+        "loo_band": "low",
+        "dropped": true
+      }
+    ],
+    "cases": [
+      {
+        "id": "tc-z-il6-signal",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.6737,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Tocilizumab blocks IL6R. OPTION (PMID 18358926) is the RA anchor. Signaling falls."
+      },
+      {
+        "id": "tc-z-il6-ligand-up",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": 1.1755,
+        "direction": "up",
+        "pass": true,
+        "rationale": "Receptor blockade lowers IL-6 clearance in the breadboard, so the ligand level rises while signaling falls."
+      },
+      {
+        "id": "ada-tnf",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.8526,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Adalimumab is a TNF-alpha inhibitor in ChEMBL and is phase 4 for rheumatoid arthritis."
+      },
+      {
+        "id": "ada-il6",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 88.0,
+        "delta": -0.2659,
+        "direction": "down",
+        "pass": true,
+        "rationale": "TNF feeds IL-6 in the placed network, so a direct TNF antibody moves IL-6 signaling down one hop."
+      },
+      {
+        "id": "cana-caps",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.851,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Canakinumab neutralizes IL-1 beta. CAPS is phase 4 and PMID 19494217."
+      },
+      {
+        "id": "secu-pso",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.8547,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Secukinumab neutralizes IL-17A. Psoriasis is phase 4 and PMID 25007392."
+      },
+      {
+        "id": "dupi-asthma",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.8316,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Dupilumab blocks IL4R, which the map extends to IL-13. Asthma is phase 4 and PMID 29782217."
+      },
+      {
+        "id": "tofa-il6",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.6125,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Tofacitinib is a JAK inhibitor. IL-6 signaling is JAK-dependent. RA is anchored by PMID 22873531."
+      },
+      {
+        "id": "dex-covid",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.5192,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Dexamethasone is a glucocorticoid receptor agonist. RECOVERY (PMID 32678530) places the oxygen-requiring COVID context."
+      },
+      {
+        "id": "uste-il17",
+        "split": "landmark",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.5306,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Ustekinumab neutralizes IL-12 and IL-23. IL-23 drives IL-17A in the psoriasis context. PMID 18486739."
+      },
+      {
+        "id": "anif-ifn",
+        "split": "novel",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.8155,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Anifrolumab blocks IFNAR1. SLE is phase 4 and PMID 31851795."
+      },
+      {
+        "id": "emap-ifng",
+        "split": "novel",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.8543,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Emapalumab neutralizes interferon gamma. HLH is the placed context and PMID 32374962."
+      },
+      {
+        "id": "cana-cantos",
+        "split": "novel",
+        "expected_band": "high",
+        "band": "high",
+        "score": 90.4,
+        "delta": -0.3478,
+        "direction": "down",
+        "pass": true,
+        "rationale": "CANTOS (PMID 28845751) places prior myocardial infarction. IL-1 beta blockade moves IL-6 one hop."
+      },
+      {
+        "id": "rux-mf",
+        "split": "novel",
+        "expected_band": "high",
+        "band": "high",
+        "score": 95.0,
+        "delta": -0.6148,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Ruxolitinib inhibits JAK1/2. Myelofibrosis is anchored by PMID 22375971. IL-6 signaling falls."
+      },
+      {
+        "id": "tc-z-ligand-down",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": 1.1755,
+        "direction": "up",
+        "pass": true,
+        "rationale": "Claiming that tocilizumab lowers the IL-6 ligand contradicts the clearance term."
+      },
+      {
+        "id": "tc-z-as-tnf",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": 0.0452,
+        "direction": "unchanged",
+        "pass": true,
+        "rationale": "Tocilizumab is not a TNF antibody. The claim is off-target."
+      },
+      {
+        "id": "secu-asthma",
+        "split": "novel",
+        "expected_band": "moderate",
+        "band": "moderate",
+        "score": 60.0,
+        "delta": -0.8547,
+        "direction": "down",
+        "pass": true,
+        "rationale": "IL-17A neutralization would lower IL-17A, but asthma is only phase 2 in the placed ChEMBL indications."
+      },
+      {
+        "id": "vedo-tnf-claim",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": 0.0,
+        "direction": "unchanged",
+        "pass": true,
+        "rationale": "Vedolizumab is an integrin antibody (PMID 23964932), not a TNF neutralizer."
+      },
+      {
+        "id": "aspirin-il6",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": -0.0601,
+        "direction": "unchanged",
+        "pass": true,
+        "rationale": "Aspirin is a cyclooxygenase inhibitor. The cytokine coupling is below the direction threshold."
+      },
+      {
+        "id": "mtx-il6",
+        "split": "novel",
+        "expected_band": "moderate",
+        "band": "moderate",
+        "score": 53.9,
+        "delta": -0.293,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Methotrexate inhibits DHFR. The IL-6 effect is indirect, so the ceiling is moderate."
+      },
+      {
+        "id": "aba-il6",
+        "split": "novel",
+        "expected_band": "moderate",
+        "band": "moderate",
+        "score": 54.0,
+        "delta": -0.3014,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Abatacept blocks CD80/CD86 costimulation. IL-6 falls indirectly."
+      },
+      {
+        "id": "tofa-tnf-ligand",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": 0.0067,
+        "direction": "unchanged",
+        "pass": true,
+        "rationale": "A JAK inhibitor is not a TNF-ligand antibody. TNF ligand level stays effectively unchanged."
+      },
+      {
+        "id": "ada-il17",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": -0.1002,
+        "direction": "unchanged",
+        "pass": true,
+        "rationale": "Anti-TNF does not move psoriasis IL-17A enough to count as a direction in this network."
+      },
+      {
+        "id": "upa-phase",
+        "split": "novel",
+        "expected_band": "moderate",
+        "band": "moderate",
+        "score": 60.0,
+        "delta": -0.6125,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Upadacitinib suppresses IL-6 signaling, but the placed ChEMBL RA indication is below phase 4 and has no literature anchor."
+      },
+      {
+        "id": "hcq-ifn",
+        "split": "novel",
+        "expected_band": "moderate",
+        "band": "moderate",
+        "score": 54.5,
+        "delta": -0.325,
+        "direction": "down",
+        "pass": true,
+        "rationale": "Hydroxychloroquine antagonizes TLR7/9. IFN-alpha falls, but the class is not IFNAR blockade."
+      },
+      {
+        "id": "rtx-tnf",
+        "split": "novel",
+        "expected_band": "low",
+        "band": "low",
+        "score": 8.0,
+        "delta": 0.0026,
+        "direction": "unchanged",
+        "pass": true,
+        "rationale": "Rituximab binds CD20. TNF signaling does not move."
+      }
+    ],
+    "what_this_measures_en": "Recovery of a pre-specified direction policy on a literature-placed cytokine network. Not prospective accuracy on a new trial.",
+    "what_this_measures_fa": "بازیابی یک سیاست جهت ازپیش‌مشخص روی شبکه سیتوکینی جاگذاری‌شده. دقت آینده‌نگر روی یک کارآزمایی تازه نیست."
+  },
+  "synthetic_bands": {
+    "high": 60,
+    "low": 60
+  }
+}

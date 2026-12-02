@@ -1,0 +1,3626 @@
+{
+  "methotrexate": {
+    "chembl_id": "CHEMBL34259",
+    "indications": [
+      {
+        "mesh_id": "D003424",
+        "mesh_heading": "Crohn Disease",
+        "efo_id": "EFO:0000384",
+        "efo_term": "Crohn's disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003093",
+        "mesh_heading": "Colitis, Ulcerative",
+        "efo_id": "EFO:0000729",
+        "efo_term": "ulcerative colitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011565",
+        "mesh_heading": "Psoriasis",
+        "efo_id": "EFO:0000676",
+        "efo_term": "psoriasis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002294",
+        "mesh_heading": "Carcinoma, Squamous Cell",
+        "efo_id": "EFO:0000181",
+        "efo_term": "head and neck squamous cell carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015535",
+        "mesh_heading": "Arthritis, Psoriatic",
+        "efo_id": "EFO:0003778",
+        "efo_term": "psoriatic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002318",
+        "mesh_heading": "Cardiovascular Diseases",
+        "efo_id": "EFO:0000319",
+        "efo_term": "cardiovascular disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "EFO:0000220",
+        "efo_term": "acute lymphoblastic leukemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D008288",
+        "mesh_heading": "Malaria",
+        "efo_id": "EFO:0001068",
+        "efo_term": "malaria",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D009157",
+        "mesh_heading": "Myasthenia Gravis",
+        "efo_id": "EFO:0004991",
+        "efo_term": "Myasthenia gravis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009203",
+        "mesh_heading": "Myocardial Infarction",
+        "efo_id": "EFO:0000612",
+        "efo_term": "myocardial infarction",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D001171",
+        "mesh_heading": "Arthritis, Juvenile",
+        "efo_id": "EFO:0002609",
+        "efo_term": "juvenile idiopathic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006828",
+        "mesh_heading": "Hydatidiform Mole",
+        "efo_id": "EFO:1000298",
+        "efo_term": "Hydatidiform Mole",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006258",
+        "mesh_heading": "Head and Neck Neoplasms",
+        "efo_id": "EFO:0004284",
+        "efo_term": "upper aerodigestive tract neoplasm",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014581",
+        "mesh_heading": "Urticaria",
+        "efo_id": "EFO:0005531",
+        "efo_term": "urticaria",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D003876",
+        "mesh_heading": "Dermatitis, Atopic",
+        "efo_id": "EFO:0000274",
+        "efo_term": "atopic eczema",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D012516",
+        "mesh_heading": "Osteosarcoma",
+        "efo_id": "EFO:0000637",
+        "efo_term": "osteosarcoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007154",
+        "mesh_heading": "Immune System Diseases",
+        "efo_id": "EFO:0000540",
+        "efo_term": "immune system disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009369",
+        "mesh_heading": "Neoplasms",
+        "efo_id": "EFO:0000616",
+        "efo_term": "neoplasm",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D008223",
+        "mesh_heading": "Lymphoma",
+        "efo_id": "EFO:0000574",
+        "efo_term": "lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009182",
+        "mesh_heading": "Mycosis Fungoides",
+        "efo_id": "EFO:1001051",
+        "efo_term": "mycosis fungoides",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012595",
+        "mesh_heading": "Scleroderma, Systemic",
+        "efo_id": "EFO:0000717",
+        "efo_term": "systemic scleroderma",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D015470",
+        "mesh_heading": "Leukemia, Myeloid, Acute",
+        "efo_id": "EFO:0000222",
+        "efo_term": "acute myeloid leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000506",
+        "mesh_heading": "Alopecia Areata",
+        "efo_id": "EFO:0004192",
+        "efo_term": "alopecia areata",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016403",
+        "mesh_heading": "Lymphoma, Large B-Cell, Diffuse",
+        "efo_id": "EFO:0000403",
+        "efo_term": "diffuse large B-cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014605",
+        "mesh_heading": "Uveitis",
+        "efo_id": "EFO:1001231",
+        "efo_term": "uveitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015456",
+        "mesh_heading": "Leukemia, Biphenotypic, Acute",
+        "efo_id": "EFO:0000094",
+        "efo_term": "B-cell acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015451",
+        "mesh_heading": "Leukemia, Lymphocytic, Chronic, B-Cell",
+        "efo_id": "EFO:0000095",
+        "efo_term": "chronic lymphocytic leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008224",
+        "mesh_heading": "Lymphoma, Follicular",
+        "efo_id": "EFO:0000096",
+        "efo_term": "neoplasm of mature B-cells",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006689",
+        "mesh_heading": "Hodgkin Disease",
+        "efo_id": "EFO:0000183",
+        "efo_term": "Hodgkins lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009190",
+        "mesh_heading": "Myelodysplastic Syndromes",
+        "efo_id": "EFO:0000198",
+        "efo_term": "myelodysplastic syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015456",
+        "mesh_heading": "Leukemia, Biphenotypic, Acute",
+        "efo_id": "EFO:0000209",
+        "efo_term": "T-cell acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016411",
+        "mesh_heading": "Lymphoma, T-Cell, Peripheral",
+        "efo_id": "EFO:0000211",
+        "efo_term": "unspecified peripheral T-cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015473",
+        "mesh_heading": "Leukemia, Promyelocytic, Acute",
+        "efo_id": "EFO:0000224",
+        "efo_term": "acute promyelocytic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001943",
+        "mesh_heading": "Breast Neoplasms",
+        "efo_id": "EFO:0000305",
+        "efo_term": "breast carcinoma",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002051",
+        "mesh_heading": "Burkitt Lymphoma",
+        "efo_id": "EFO:0000309",
+        "efo_term": "Burkitts lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015464",
+        "mesh_heading": "Leukemia, Myelogenous, Chronic, BCR-ABL Positive",
+        "efo_id": "EFO:0000339",
+        "efo_term": "chronic myelogenous leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008545",
+        "mesh_heading": "Melanoma",
+        "efo_id": "EFO:0000389",
+        "efo_term": "cutaneous melanoma",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D003882",
+        "mesh_heading": "Dermatomyositis",
+        "efo_id": "EFO:0000398",
+        "efo_term": "dermatomyositis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003882",
+        "mesh_heading": "Dermatomyositis",
+        "efo_id": "EFO:0000557",
+        "efo_term": "juvenile dermatomyositis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007938",
+        "mesh_heading": "Leukemia",
+        "efo_id": "EFO:0000565",
+        "efo_term": "leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008654",
+        "mesh_heading": "Mesothelioma",
+        "efo_id": "EFO:0000588",
+        "efo_term": "mesothelioma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D012509",
+        "mesh_heading": "Sarcoma",
+        "efo_id": "EFO:0000691",
+        "efo_term": "sarcoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D002294",
+        "mesh_heading": "Carcinoma, Squamous Cell",
+        "efo_id": "EFO:0000707",
+        "efo_term": "squamous cell carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015658",
+        "mesh_heading": "HIV Infections",
+        "efo_id": "EFO:0000764",
+        "efo_term": "HIV infection",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D008654",
+        "mesh_heading": "Mesothelioma",
+        "efo_id": "EFO:0000770",
+        "efo_term": "malignant pleural mesothelioma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010051",
+        "mesh_heading": "Ovarian Neoplasms",
+        "efo_id": "EFO:0001075",
+        "efo_term": "ovarian carcinoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009101",
+        "mesh_heading": "Multiple Myeloma",
+        "efo_id": "EFO:0001378",
+        "efo_term": "multiple myeloma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D019337",
+        "mesh_heading": "Hematologic Neoplasms",
+        "efo_id": "EFO:0001642",
+        "efo_term": "lymphoid neoplasm",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D055728",
+        "mesh_heading": "Primary Myelofibrosis",
+        "efo_id": "EFO:0002430",
+        "efo_term": "primary myelofibrosis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008527",
+        "mesh_heading": "Medulloblastoma",
+        "efo_id": "EFO:0002939",
+        "efo_term": "medulloblastoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017728",
+        "mesh_heading": "Lymphoma, Large-Cell, Anaplastic",
+        "efo_id": "EFO:0003032",
+        "efo_term": "anaplastic large cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001932",
+        "mesh_heading": "Brain Neoplasms",
+        "efo_id": "EFO:0003833",
+        "efo_term": "brain neoplasm",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001943",
+        "mesh_heading": "Breast Neoplasms",
+        "efo_id": "EFO:0003869",
+        "efo_term": "breast neoplasm",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013167",
+        "mesh_heading": "Spondylitis, Ankylosing",
+        "efo_id": "EFO:0003898",
+        "efo_term": "ankylosing spondylitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009196",
+        "mesh_heading": "Myeloproliferative Disorders",
+        "efo_id": "EFO:0004251",
+        "efo_term": "myeloproliferative disorder",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007945",
+        "mesh_heading": "Leukemia, Lymphoid",
+        "efo_id": "EFO:0004289",
+        "efo_term": "lymphoid leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006086",
+        "mesh_heading": "Graft vs Host Disease",
+        "efo_id": "EFO:0004599",
+        "efo_term": "acute graft vs. host disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D018242",
+        "mesh_heading": "Neuroectodermal Tumors, Primitive",
+        "efo_id": "EFO:0005235",
+        "efo_term": "primitive neuroectodermal tumor",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014890",
+        "mesh_heading": "Granulomatosis with Polyangiitis",
+        "efo_id": "EFO:0005297",
+        "efo_term": "Granulomatosis with Polyangiitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008228",
+        "mesh_heading": "Lymphoma, Non-Hodgkin",
+        "efo_id": "EFO:0005952",
+        "efo_term": "non-Hodgkins lymphoma",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007952",
+        "mesh_heading": "Leukemia, Plasma Cell",
+        "efo_id": "EFO:0006475",
+        "efo_term": "plasma cell leukemia",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D003251",
+        "mesh_heading": "Constriction, Pathologic",
+        "efo_id": "EFO:0006818",
+        "efo_term": "stricture",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006258",
+        "mesh_heading": "Head and Neck Neoplasms",
+        "efo_id": "EFO:0006859",
+        "efo_term": "head and neck malignant neoplasia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D010391",
+        "mesh_heading": "Pemphigoid, Bullous",
+        "efo_id": "EFO:0007187",
+        "efo_term": "bullous pemphigoid",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054429",
+        "mesh_heading": "Leukemia, Myelomonocytic, Juvenile",
+        "efo_id": "EFO:1000309",
+        "efo_term": "Juvenile Myelomonocytic Leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006646",
+        "mesh_heading": "Histiocytosis, Langerhans-Cell",
+        "efo_id": "EFO:1000318",
+        "efo_term": "Langerhans Cell Histiocytosis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006319",
+        "mesh_heading": "Hearing Loss, Sensorineural",
+        "efo_id": "EFO:1001176",
+        "efo_term": "sensorineural hearing loss",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D013700",
+        "mesh_heading": "Giant Cell Arteritis",
+        "efo_id": "EFO:1001209",
+        "efo_term": "temporal arteritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016483",
+        "mesh_heading": "Lymphoma, AIDS-Related",
+        "efo_id": "EFO:1001365",
+        "efo_term": "Lymphoma, AIDS-Related",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D020522",
+        "mesh_heading": "Lymphoma, Mantle-Cell",
+        "efo_id": "EFO:1001469",
+        "efo_term": "Mantle cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015266",
+        "mesh_heading": "Carcinoma, Merkel Cell",
+        "efo_id": "EFO:1001471",
+        "efo_term": "Merkel cell skin cancer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008105",
+        "mesh_heading": "Liver Cirrhosis, Biliary",
+        "efo_id": "EFO:1001486",
+        "efo_term": "primary biliary cirrhosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015477",
+        "mesh_heading": "Leukemia, Myelomonocytic, Chronic",
+        "efo_id": "EFO:1001779",
+        "efo_term": "chronic myelomonocytic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054218",
+        "mesh_heading": "Precursor T-Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "EFO:1001830",
+        "efo_term": "precursor T-cell lymphoblastic leukemia-lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000741",
+        "mesh_heading": "Anemia, Aplastic",
+        "efo_id": "HP:0001915",
+        "efo_term": "Aplastic anemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007249",
+        "mesh_heading": "Inflammation",
+        "efo_id": "MP:0001845",
+        "efo_term": "inflammation",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D007119",
+        "mesh_heading": "Immunoblastic Lymphadenopathy",
+        "efo_id": "EFO:0000255",
+        "efo_term": "angioimmunoblastic T-cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011087",
+        "mesh_heading": "Polycythemia Vera",
+        "efo_id": "EFO:0002429",
+        "efo_term": "polycythemia vera",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D014657",
+        "mesh_heading": "Vasculitis",
+        "efo_id": "EFO:0006803",
+        "efo_term": "vasculitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008258",
+        "mesh_heading": "Waldenstrom Macroglobulinemia",
+        "efo_id": "EFO:0009441",
+        "efo_term": "Waldenstrom macroglobulinemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009362",
+        "mesh_heading": "Neoplasm Metastasis",
+        "efo_id": "EFO:0009708",
+        "efo_term": "metastasis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D012751",
+        "mesh_heading": "Sezary Syndrome",
+        "efo_id": "EFO:1000785",
+        "efo_term": "Sezary's disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011565",
+        "mesh_heading": "Psoriasis",
+        "efo_id": "EFO:1001494",
+        "efo_term": "psoriasis vulgaris",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011271",
+        "mesh_heading": "Pregnancy, Ectopic",
+        "efo_id": "HP:0031456",
+        "efo_term": "Ectopic pregnancy",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D004915",
+        "mesh_heading": "Leukemia, Erythroblastic, Acute",
+        "efo_id": "EFO:0000218",
+        "efo_term": "acute erythroleukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007948",
+        "mesh_heading": "Leukemia, Monocytic, Acute",
+        "efo_id": "EFO:0000221",
+        "efo_term": "acute monocytic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015479",
+        "mesh_heading": "Leukemia, Myelomonocytic, Acute",
+        "efo_id": "EFO:0000223",
+        "efo_term": "acute myelomonocytic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009447",
+        "mesh_heading": "Neuroblastoma",
+        "efo_id": "EFO:0000621",
+        "efo_term": "neuroblastoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009196",
+        "mesh_heading": "Myeloproliferative Disorders",
+        "efo_id": "EFO:0002428",
+        "efo_term": "chronic myeloproliferative disorder",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D002822",
+        "mesh_heading": "Choriocarcinoma",
+        "efo_id": "EFO:0002893",
+        "efo_term": "choriocarcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007947",
+        "mesh_heading": "Leukemia, Megakaryoblastic, Acute",
+        "efo_id": "EFO:0003025",
+        "efo_term": "acute megakaryoblastic leukaemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015470",
+        "mesh_heading": "Leukemia, Myeloid, Acute",
+        "efo_id": "EFO:0003027",
+        "efo_term": "acute myeloblastic leukemia without maturation",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000753",
+        "mesh_heading": "Anemia, Refractory",
+        "efo_id": "EFO:0003802",
+        "efo_term": "refractory anemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000754",
+        "mesh_heading": "Anemia, Refractory, with Excess of Blasts",
+        "efo_id": "EFO:0003811",
+        "efo_term": "refractory anemia with excess blasts",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014820",
+        "mesh_heading": "Vitiligo",
+        "efo_id": "EFO:0004208",
+        "efo_term": "Vitiligo",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D056833",
+        "mesh_heading": "Central Serous Chorioretinopathy",
+        "efo_id": "EFO:0009784",
+        "efo_term": "central serous retinopathy",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D001752",
+        "mesh_heading": "Blast Crisis",
+        "efo_id": "EFO:1000131",
+        "efo_term": "Blast Phase Chronic Myelogenous Leukemia, BCR-ABL1 Positive",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D016543",
+        "mesh_heading": "Central Nervous System Neoplasms",
+        "efo_id": "EFO:1000158",
+        "efo_term": "Central Nervous System Neoplasm",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015867",
+        "mesh_heading": "Uveitis, Intermediate",
+        "efo_id": "EFO:1000986",
+        "efo_term": "intermediate uveitis",
+        "max_phase": "3.0"
+      }
+    ]
+  },
+  "prednisolone": {
+    "chembl_id": "CHEMBL131",
+    "indications": [
+      {
+        "mesh_id": "D005128",
+        "mesh_heading": "Eye Diseases",
+        "efo_id": "EFO:0005752",
+        "efo_term": "eye inflammation",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015508",
+        "mesh_heading": "Nasal Obstruction",
+        "efo_id": "HP:0001742",
+        "efo_term": "Nasal congestion",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009404",
+        "mesh_heading": "Nephrotic Syndrome",
+        "efo_id": "EFO:0004255",
+        "efo_term": "nephrotic syndrome",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007918",
+        "mesh_heading": "Leprosy",
+        "efo_id": "EFO:0001054",
+        "efo_term": "leprosy",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009101",
+        "mesh_heading": "Multiple Myeloma",
+        "efo_id": "EFO:0001378",
+        "efo_term": "multiple myeloma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D029424",
+        "mesh_heading": "Pulmonary Disease, Chronic Obstructive",
+        "efo_id": "EFO:0000341",
+        "efo_term": "chronic obstructive pulmonary disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003093",
+        "mesh_heading": "Colitis, Ulcerative",
+        "efo_id": "EFO:0000729",
+        "efo_term": "ulcerative colitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015658",
+        "mesh_heading": "HIV Infections",
+        "efo_id": "EFO:0000764",
+        "efo_term": "HIV infection",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D003876",
+        "mesh_heading": "Dermatitis, Atopic",
+        "efo_id": "EFO:0000274",
+        "efo_term": "atopic eczema",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003877",
+        "mesh_heading": "Dermatitis, Contact",
+        "efo_id": "EFO:0005319",
+        "efo_term": "contact dermatitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006563",
+        "mesh_heading": "Herpes Zoster Ophthalmicus",
+        "efo_id": "EFO:0007403",
+        "efo_term": "ophthalmic herpes zoster",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002062",
+        "mesh_heading": "Bursitis",
+        "efo_id": "EFO:1000941",
+        "efo_term": "frozen shoulder",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007500",
+        "mesh_heading": "Iritis",
+        "efo_id": "EFO:1000997",
+        "efo_term": "iritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003424",
+        "mesh_heading": "Crohn Disease",
+        "efo_id": "EFO:0000384",
+        "efo_term": "Crohn's disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003882",
+        "mesh_heading": "Dermatomyositis",
+        "efo_id": "EFO:0000398",
+        "efo_term": "dermatomyositis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D008223",
+        "mesh_heading": "Lymphoma",
+        "efo_id": "EFO:0000574",
+        "efo_term": "lymphoma",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D001171",
+        "mesh_heading": "Arthritis, Juvenile",
+        "efo_id": "EFO:0002609",
+        "efo_term": "juvenile idiopathic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003874",
+        "mesh_heading": "Dermatitis Herpetiformis",
+        "efo_id": "EFO:1000684",
+        "efo_term": "dermatitis herpetiformis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D000741",
+        "mesh_heading": "Anemia, Aplastic",
+        "efo_id": "HP:0001915",
+        "efo_term": "Aplastic anemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013167",
+        "mesh_heading": "Spondylitis, Ankylosing",
+        "efo_id": "EFO:0003898",
+        "efo_term": "ankylosing spondylitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006255",
+        "mesh_heading": "Rhinitis, Allergic, Seasonal",
+        "efo_id": "EFO:0005854",
+        "efo_term": "allergic rhinitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009902",
+        "mesh_heading": "Optic Neuritis",
+        "efo_id": "EFO:0007405",
+        "efo_term": "optic neuritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014235",
+        "mesh_heading": "Trichinellosis",
+        "efo_id": "EFO:0007520",
+        "efo_term": "trichinosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011565",
+        "mesh_heading": "Psoriasis",
+        "efo_id": "EFO:0000676",
+        "efo_term": "psoriasis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015535",
+        "mesh_heading": "Arthritis, Psoriatic",
+        "efo_id": "EFO:0003778",
+        "efo_term": "psoriatic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D000743",
+        "mesh_heading": "Anemia, Hemolytic",
+        "efo_id": "EFO:0005558",
+        "efo_term": "hemolytic anemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007938",
+        "mesh_heading": "Leukemia",
+        "efo_id": "EFO:0000565",
+        "efo_term": "leukemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011014",
+        "mesh_heading": "Pneumonia",
+        "efo_id": "EFO:0003106",
+        "efo_term": "pneumonia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014390",
+        "mesh_heading": "Tuberculosis, Meningeal",
+        "efo_id": "EFO:1000039",
+        "efo_term": "meningeal tuberculosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013968",
+        "mesh_heading": "Thyroiditis, Subacute",
+        "efo_id": "EFO:1001194",
+        "efo_term": "subacute thyroiditis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013921",
+        "mesh_heading": "Thrombocytopenia",
+        "efo_id": "HP:0001873",
+        "efo_term": "Thrombocytopenia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015210",
+        "mesh_heading": "Arthritis, Gouty",
+        "efo_id": "EFO:0004274",
+        "efo_term": "gout",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003233",
+        "mesh_heading": "Conjunctivitis, Allergic",
+        "efo_id": "EFO:0007141",
+        "efo_term": "allergic conjunctivitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014397",
+        "mesh_heading": "Tuberculosis, Pulmonary",
+        "efo_id": "EFO:1000049",
+        "efo_term": "pulmonary tuberculosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009879",
+        "mesh_heading": "Ophthalmia, Sympathetic",
+        "efo_id": "EFO:1001205",
+        "efo_term": "sympathetic ophthalmia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D010437",
+        "mesh_heading": "Peptic Ulcer",
+        "efo_id": "HP:0004398",
+        "efo_term": "Peptic ulcer",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D004892",
+        "mesh_heading": "Erythema Multiforme",
+        "efo_id": "EFO:1000694",
+        "efo_term": "erythema multiforme",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012628",
+        "mesh_heading": "Dermatitis, Seborrheic",
+        "efo_id": "EFO:1000764",
+        "efo_term": "seborrheic dermatitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009182",
+        "mesh_heading": "Mycosis Fungoides",
+        "efo_id": "EFO:1001051",
+        "efo_term": "mycosis fungoides",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015866",
+        "mesh_heading": "Uveitis, Posterior",
+        "efo_id": "EFO:1001119",
+        "efo_term": "posterior uveitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013717",
+        "mesh_heading": "Tenosynovitis",
+        "efo_id": "EFO:1001435",
+        "efo_term": "tenosynovitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013281",
+        "mesh_heading": "Stomatitis, Aphthous",
+        "efo_id": "EFO:0003938",
+        "efo_term": "aphthous ulcer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006391",
+        "mesh_heading": "Hemangioma",
+        "efo_id": "EFO:1000635",
+        "efo_term": "hemangioma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D005922",
+        "mesh_heading": "Glomerulonephritis, IGA",
+        "efo_id": "EFO:0004194",
+        "efo_term": "IGA glomerulonephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006934",
+        "mesh_heading": "Hypercalcemia",
+        "efo_id": "HP:0003072",
+        "efo_term": "Hypercalcemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011671",
+        "mesh_heading": "Pulpitis",
+        "efo_id": "EFO:1001139",
+        "efo_term": "pulpitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054990",
+        "mesh_heading": "Idiopathic Pulmonary Fibrosis",
+        "efo_id": "EFO:0000768",
+        "efo_term": "idiopathic pulmonary fibrosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006519",
+        "mesh_heading": "Hepatitis, Alcoholic",
+        "efo_id": "EFO:1001345",
+        "efo_term": "Hepatitis, Alcoholic",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D010493",
+        "mesh_heading": "Pericarditis",
+        "efo_id": "EFO:0007427",
+        "efo_term": "pericarditis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008224",
+        "mesh_heading": "Lymphoma, Follicular",
+        "efo_id": "EFO:0000096",
+        "efo_term": "neoplasm of mature B-cells",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006528",
+        "mesh_heading": "Carcinoma, Hepatocellular",
+        "efo_id": "EFO:0000182",
+        "efo_term": "hepatocellular carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006689",
+        "mesh_heading": "Hodgkin Disease",
+        "efo_id": "EFO:0000183",
+        "efo_term": "Hodgkins lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D016411",
+        "mesh_heading": "Lymphoma, T-Cell, Peripheral",
+        "efo_id": "EFO:0000211",
+        "efo_term": "unspecified peripheral T-cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "EFO:0000220",
+        "efo_term": "acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007119",
+        "mesh_heading": "Immunoblastic Lymphadenopathy",
+        "efo_id": "EFO:0000255",
+        "efo_term": "angioimmunoblastic T-cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D016403",
+        "mesh_heading": "Lymphoma, Large B-Cell, Diffuse",
+        "efo_id": "EFO:0000403",
+        "efo_term": "diffuse large B-cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007246",
+        "mesh_heading": "Infertility",
+        "efo_id": "EFO:0000545",
+        "efo_term": "infertility",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011471",
+        "mesh_heading": "Prostatic Neoplasms",
+        "efo_id": "EFO:0000673",
+        "efo_term": "prostate adenocarcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008545",
+        "mesh_heading": "Melanoma",
+        "efo_id": "EFO:0000756",
+        "efo_term": "melanoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008067",
+        "mesh_heading": "Lipoma",
+        "efo_id": "EFO:0000759",
+        "efo_term": "lipoma",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D002446",
+        "mesh_heading": "Celiac Disease",
+        "efo_id": "EFO:0001060",
+        "efo_term": "celiac disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011471",
+        "mesh_heading": "Prostatic Neoplasms",
+        "efo_id": "EFO:0001663",
+        "efo_term": "prostate carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017728",
+        "mesh_heading": "Lymphoma, Large-Cell, Anaplastic",
+        "efo_id": "EFO:0003032",
+        "efo_term": "anaplastic large cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D007674",
+        "mesh_heading": "Kidney Diseases",
+        "efo_id": "EFO:0003086",
+        "efo_term": "kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D051436",
+        "mesh_heading": "Renal Insufficiency, Chronic",
+        "efo_id": "EFO:0003884",
+        "efo_term": "chronic kidney disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009080",
+        "mesh_heading": "Mucocutaneous Lymph Node Syndrome",
+        "efo_id": "EFO:0004246",
+        "efo_term": "mucocutaneous lymph node syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014890",
+        "mesh_heading": "Granulomatosis with Polyangiitis",
+        "efo_id": "EFO:0005297",
+        "efo_term": "Granulomatosis with Polyangiitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008181",
+        "mesh_heading": "Lupus Nephritis",
+        "efo_id": "EFO:0005761",
+        "efo_term": "lupus nephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008228",
+        "mesh_heading": "Lymphoma, Non-Hodgkin",
+        "efo_id": "EFO:0005952",
+        "efo_term": "non-Hodgkins lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001229",
+        "mesh_heading": "Aspergillosis, Allergic Bronchopulmonary",
+        "efo_id": "EFO:0007140",
+        "efo_term": "allergic bronchopulmonary aspergillosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016553",
+        "mesh_heading": "Purpura, Thrombocytopenic, Idiopathic",
+        "efo_id": "EFO:0007160",
+        "efo_term": "autoimmune thrombocytopenic purpura",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015267",
+        "mesh_heading": "Churg-Strauss Syndrome",
+        "efo_id": "EFO:0007208",
+        "efo_term": "Churg-Strauss syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003440",
+        "mesh_heading": "Croup",
+        "efo_id": "EFO:0007227",
+        "efo_term": "croup",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D055953",
+        "mesh_heading": "Microscopic Polyangiitis",
+        "efo_id": "EFO:1000784",
+        "efo_term": "microscopic polyangiitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D047748",
+        "mesh_heading": "Pituitary ACTH Hypersecretion",
+        "efo_id": "EFO:1001110",
+        "efo_term": "pituitary-dependent Cushing's disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D000744",
+        "mesh_heading": "Anemia, Hemolytic, Autoimmune",
+        "efo_id": "EFO:1001264",
+        "efo_term": "Anemia, Hemolytic, Autoimmune",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000542",
+        "mesh_heading": "Alveolitis, Extrinsic Allergic",
+        "efo_id": "EFO:1001321",
+        "efo_term": "extrinsic allergic alveolitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D017681",
+        "mesh_heading": "Hypereosinophilic Syndrome",
+        "efo_id": "EFO:1001467",
+        "efo_term": "Hypereosinophilic syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D004485",
+        "mesh_heading": "Eczema",
+        "efo_id": "HP:0000964",
+        "efo_term": "Eczematoid dermatitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006261",
+        "mesh_heading": "Headache",
+        "efo_id": "HP:0002315",
+        "efo_term": "Headache",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007249",
+        "mesh_heading": "Inflammation",
+        "efo_id": "MP:0001845",
+        "efo_term": "inflammation",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011657",
+        "mesh_heading": "Pulmonary Eosinophilia",
+        "efo_id": "EFO:0007257",
+        "efo_term": "eosinophilic pneumonia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012595",
+        "mesh_heading": "Scleroderma, Systemic",
+        "efo_id": "EFO:0000717",
+        "efo_term": "systemic scleroderma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008268",
+        "mesh_heading": "Macular Degeneration",
+        "efo_id": "EFO:0001365",
+        "efo_term": "age-related macular degeneration",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D015433",
+        "mesh_heading": "Glomerulonephritis, Membranous",
+        "efo_id": "EFO:0004254",
+        "efo_term": "membranous glomerulonephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D056648",
+        "mesh_heading": "Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis",
+        "efo_id": "EFO:0004826",
+        "efo_term": "anti-neutrophil antibody associated vasculitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011111",
+        "mesh_heading": "Polymyalgia Rheumatica",
+        "efo_id": "EFO:0008518",
+        "efo_term": "polymyalgia rheumatica",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000026",
+        "mesh_heading": "Abortion, Habitual",
+        "efo_id": "EFO:1000954",
+        "efo_term": "habitual abortion",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016727",
+        "mesh_heading": "Orbital Pseudotumor",
+        "efo_id": "EFO:1001077",
+        "efo_term": "orbital plasma cell granuloma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D013700",
+        "mesh_heading": "Giant Cell Arteritis",
+        "efo_id": "EFO:1001209",
+        "efo_term": "temporal arteritis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015456",
+        "mesh_heading": "Leukemia, Biphenotypic, Acute",
+        "efo_id": "EFO:0000209",
+        "efo_term": "T-cell acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D005902",
+        "mesh_heading": "Glaucoma, Open-Angle",
+        "efo_id": "EFO:0004190",
+        "efo_term": "open-angle glaucoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006111",
+        "mesh_heading": "Graves Disease",
+        "efo_id": "EFO:0004237",
+        "efo_term": "Graves disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D013585",
+        "mesh_heading": "Synovitis",
+        "efo_id": "EFO:0008997",
+        "efo_term": "synovitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007634",
+        "mesh_heading": "Keratitis",
+        "efo_id": "EFO:0009449",
+        "efo_term": "keratitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003873",
+        "mesh_heading": "Dermatitis, Exfoliative",
+        "efo_id": "EFO:0009456",
+        "efo_term": "exfoliative dermatitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006484",
+        "mesh_heading": "Hemorrhoids",
+        "efo_id": "EFO:0009552",
+        "efo_term": "hemorrhoid",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009205",
+        "mesh_heading": "Myocarditis",
+        "efo_id": "EFO:0009609",
+        "efo_term": "myocarditis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009798",
+        "mesh_heading": "Ocular Hypertension",
+        "efo_id": "EFO:1001069",
+        "efo_term": "ocular hypertension",
+        "max_phase": "3.0"
+      }
+    ]
+  },
+  "prednisone": {
+    "chembl_id": "CHEMBL635",
+    "indications": [
+      {
+        "mesh_id": "D009298",
+        "mesh_heading": "Nasal Polyps",
+        "efo_id": "EFO:1000391",
+        "efo_term": "Nasal Cavity Polyp",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017565",
+        "mesh_heading": "Sarcoidosis, Pulmonary",
+        "efo_id": "DOID:13406",
+        "efo_term": "pulmonary sarcoidosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012585",
+        "mesh_heading": "Sciatica",
+        "efo_id": "HP:0011868",
+        "efo_term": "Sciatica",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014890",
+        "mesh_heading": "Granulomatosis with Polyangiitis",
+        "efo_id": "EFO:0005297",
+        "efo_term": "Granulomatosis with Polyangiitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D029424",
+        "mesh_heading": "Pulmonary Disease, Chronic Obstructive",
+        "efo_id": "EFO:0000341",
+        "efo_term": "chronic obstructive pulmonary disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006333",
+        "mesh_heading": "Heart Failure",
+        "efo_id": "EFO:0003144",
+        "efo_term": "heart failure",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009101",
+        "mesh_heading": "Multiple Myeloma",
+        "efo_id": "EFO:0001378",
+        "efo_term": "multiple myeloma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011014",
+        "mesh_heading": "Pneumonia",
+        "efo_id": "EFO:0003106",
+        "efo_term": "pneumonia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011471",
+        "mesh_heading": "Prostatic Neoplasms",
+        "efo_id": "EFO:0001663",
+        "efo_term": "prostate carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009157",
+        "mesh_heading": "Myasthenia Gravis",
+        "efo_id": "EFO:0004991",
+        "efo_term": "Myasthenia gravis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006255",
+        "mesh_heading": "Rhinitis, Allergic, Seasonal",
+        "efo_id": "EFO:0005854",
+        "efo_term": "allergic rhinitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009190",
+        "mesh_heading": "Myelodysplastic Syndromes",
+        "efo_id": "EFO:0000198",
+        "efo_term": "myelodysplastic syndrome",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006526",
+        "mesh_heading": "Hepatitis C",
+        "efo_id": "EFO:0003047",
+        "efo_term": "hepatitis C virus infection",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D012852",
+        "mesh_heading": "Sinusitis",
+        "efo_id": "EFO:0007486",
+        "efo_term": "sinusitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001327",
+        "mesh_heading": "Autoimmune Diseases",
+        "efo_id": "EFO:0005140",
+        "efo_term": "autoimmune disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D003424",
+        "mesh_heading": "Crohn Disease",
+        "efo_id": "EFO:0000384",
+        "efo_term": "Crohn's disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003093",
+        "mesh_heading": "Colitis, Ulcerative",
+        "efo_id": "EFO:0000729",
+        "efo_term": "ulcerative colitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D017285",
+        "mesh_heading": "Polymyositis",
+        "efo_id": "EFO:0003063",
+        "efo_term": "polymyositis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006255",
+        "mesh_heading": "Rhinitis, Allergic, Seasonal",
+        "efo_id": "EFO:0003956",
+        "efo_term": "seasonal allergic rhinitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015210",
+        "mesh_heading": "Arthritis, Gouty",
+        "efo_id": "EFO:0004274",
+        "efo_term": "gout",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D000743",
+        "mesh_heading": "Anemia, Hemolytic",
+        "efo_id": "EFO:0005558",
+        "efo_term": "hemolytic anemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003876",
+        "mesh_heading": "Dermatitis, Atopic",
+        "efo_id": "EFO:0000274",
+        "efo_term": "atopic eczema",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013167",
+        "mesh_heading": "Spondylitis, Ankylosing",
+        "efo_id": "EFO:0003898",
+        "efo_term": "ankylosing spondylitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003877",
+        "mesh_heading": "Dermatitis, Contact",
+        "efo_id": "EFO:0005319",
+        "efo_term": "contact dermatitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013717",
+        "mesh_heading": "Tenosynovitis",
+        "efo_id": "EFO:1001435",
+        "efo_term": "tenosynovitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011565",
+        "mesh_heading": "Psoriasis",
+        "efo_id": "EFO:0000676",
+        "efo_term": "psoriasis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014390",
+        "mesh_heading": "Tuberculosis, Meningeal",
+        "efo_id": "EFO:1000039",
+        "efo_term": "meningeal tuberculosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002062",
+        "mesh_heading": "Bursitis",
+        "efo_id": "EFO:1000941",
+        "efo_term": "frozen shoulder",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003882",
+        "mesh_heading": "Dermatomyositis",
+        "efo_id": "EFO:0000398",
+        "efo_term": "dermatomyositis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D001171",
+        "mesh_heading": "Arthritis, Juvenile",
+        "efo_id": "EFO:0002609",
+        "efo_term": "juvenile idiopathic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D016553",
+        "mesh_heading": "Purpura, Thrombocytopenic, Idiopathic",
+        "efo_id": "EFO:0007160",
+        "efo_term": "autoimmune thrombocytopenic purpura",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009182",
+        "mesh_heading": "Mycosis Fungoides",
+        "efo_id": "EFO:1001051",
+        "efo_term": "mycosis fungoides",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013968",
+        "mesh_heading": "Thyroiditis, Subacute",
+        "efo_id": "EFO:1001194",
+        "efo_term": "subacute thyroiditis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D008223",
+        "mesh_heading": "Lymphoma",
+        "efo_id": "EFO:0000574",
+        "efo_term": "lymphoma",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009902",
+        "mesh_heading": "Optic Neuritis",
+        "efo_id": "EFO:0007405",
+        "efo_term": "optic neuritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014397",
+        "mesh_heading": "Tuberculosis, Pulmonary",
+        "efo_id": "EFO:1000049",
+        "efo_term": "pulmonary tuberculosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003874",
+        "mesh_heading": "Dermatitis Herpetiformis",
+        "efo_id": "EFO:1000684",
+        "efo_term": "dermatitis herpetiformis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012628",
+        "mesh_heading": "Dermatitis, Seborrheic",
+        "efo_id": "EFO:1000764",
+        "efo_term": "seborrheic dermatitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015866",
+        "mesh_heading": "Uveitis, Posterior",
+        "efo_id": "EFO:1001119",
+        "efo_term": "posterior uveitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007938",
+        "mesh_heading": "Leukemia",
+        "efo_id": "EFO:0000565",
+        "efo_term": "leukemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015535",
+        "mesh_heading": "Arthritis, Psoriatic",
+        "efo_id": "EFO:0003778",
+        "efo_term": "psoriatic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013262",
+        "mesh_heading": "Stevens-Johnson Syndrome",
+        "efo_id": "EFO:0004276",
+        "efo_term": "Stevens-Johnson syndrome",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D010392",
+        "mesh_heading": "Pemphigus",
+        "efo_id": "EFO:0004719",
+        "efo_term": "pemphigus vulgaris",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D001168",
+        "mesh_heading": "Arthritis",
+        "efo_id": "EFO:0005856",
+        "efo_term": "arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D001607",
+        "mesh_heading": "Berylliosis",
+        "efo_id": "EFO:0007168",
+        "efo_term": "berylliosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D011657",
+        "mesh_heading": "Pulmonary Eosinophilia",
+        "efo_id": "EFO:0007257",
+        "efo_term": "eosinophilic pneumonia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014235",
+        "mesh_heading": "Trichinellosis",
+        "efo_id": "EFO:0007520",
+        "efo_term": "trichinosis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013921",
+        "mesh_heading": "Thrombocytopenia",
+        "efo_id": "HP:0001873",
+        "efo_term": "Thrombocytopenia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009404",
+        "mesh_heading": "Nephrotic Syndrome",
+        "efo_id": "EFO:0004255",
+        "efo_term": "nephrotic syndrome",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003233",
+        "mesh_heading": "Conjunctivitis, Allergic",
+        "efo_id": "EFO:0007141",
+        "efo_term": "allergic conjunctivitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006563",
+        "mesh_heading": "Herpes Zoster Ophthalmicus",
+        "efo_id": "EFO:0007403",
+        "efo_term": "ophthalmic herpes zoster",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D004892",
+        "mesh_heading": "Erythema Multiforme",
+        "efo_id": "EFO:1000694",
+        "efo_term": "erythema multiforme",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007500",
+        "mesh_heading": "Iritis",
+        "efo_id": "EFO:1000997",
+        "efo_term": "iritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009879",
+        "mesh_heading": "Ophthalmia, Sympathetic",
+        "efo_id": "EFO:1001205",
+        "efo_term": "sympathetic ophthalmia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D000741",
+        "mesh_heading": "Anemia, Aplastic",
+        "efo_id": "HP:0001915",
+        "efo_term": "Aplastic anemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "EFO:0000220",
+        "efo_term": "acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D055728",
+        "mesh_heading": "Primary Myelofibrosis",
+        "efo_id": "EFO:0002430",
+        "efo_term": "primary myelofibrosis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011471",
+        "mesh_heading": "Prostatic Neoplasms",
+        "efo_id": "EFO:0000673",
+        "efo_term": "prostate adenocarcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008171",
+        "mesh_heading": "Lung Diseases",
+        "efo_id": "EFO:0003818",
+        "efo_term": "lung disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006391",
+        "mesh_heading": "Hemangioma",
+        "efo_id": "EFO:1000635",
+        "efo_term": "hemangioma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D014581",
+        "mesh_heading": "Urticaria",
+        "efo_id": "EFO:0005531",
+        "efo_term": "urticaria",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003638",
+        "mesh_heading": "Deafness",
+        "efo_id": "EFO:0001063",
+        "efo_term": "deafness",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D005922",
+        "mesh_heading": "Glomerulonephritis, IGA",
+        "efo_id": "EFO:0004194",
+        "efo_term": "IGA glomerulonephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006934",
+        "mesh_heading": "Hypercalcemia",
+        "efo_id": "HP:0003072",
+        "efo_term": "Hypercalcemia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006086",
+        "mesh_heading": "Graft vs Host Disease",
+        "efo_id": "EFO:0004599",
+        "efo_term": "acute graft vs. host disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006519",
+        "mesh_heading": "Hepatitis, Alcoholic",
+        "efo_id": "EFO:1001345",
+        "efo_term": "Hepatitis, Alcoholic",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D014605",
+        "mesh_heading": "Uveitis",
+        "efo_id": "EFO:1001231",
+        "efo_term": "uveitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D012221",
+        "mesh_heading": "Rhinitis, Allergic, Perennial",
+        "efo_id": "EFO:1001417",
+        "efo_term": "Rhinitis, Allergic, Perennial",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D020522",
+        "mesh_heading": "Lymphoma, Mantle-Cell",
+        "efo_id": "EFO:1001469",
+        "efo_term": "Mantle cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015451",
+        "mesh_heading": "Leukemia, Lymphocytic, Chronic, B-Cell",
+        "efo_id": "EFO:0000095",
+        "efo_term": "chronic lymphocytic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008224",
+        "mesh_heading": "Lymphoma, Follicular",
+        "efo_id": "EFO:0000096",
+        "efo_term": "neoplasm of mature B-cells",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006528",
+        "mesh_heading": "Carcinoma, Hepatocellular",
+        "efo_id": "EFO:0000182",
+        "efo_term": "hepatocellular carcinoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006689",
+        "mesh_heading": "Hodgkin Disease",
+        "efo_id": "EFO:0000183",
+        "efo_term": "Hodgkins lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011471",
+        "mesh_heading": "Prostatic Neoplasms",
+        "efo_id": "EFO:0000196",
+        "efo_term": "metastatic prostate cancer",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015456",
+        "mesh_heading": "Leukemia, Biphenotypic, Acute",
+        "efo_id": "EFO:0000209",
+        "efo_term": "T-cell acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016411",
+        "mesh_heading": "Lymphoma, T-Cell, Peripheral",
+        "efo_id": "EFO:0000211",
+        "efo_term": "unspecified peripheral T-cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015470",
+        "mesh_heading": "Leukemia, Myeloid, Acute",
+        "efo_id": "EFO:0000222",
+        "efo_term": "acute myeloid leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007119",
+        "mesh_heading": "Immunoblastic Lymphadenopathy",
+        "efo_id": "EFO:0000255",
+        "efo_term": "angioimmunoblastic T-cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D002051",
+        "mesh_heading": "Burkitt Lymphoma",
+        "efo_id": "EFO:0000309",
+        "efo_term": "Burkitts lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009202",
+        "mesh_heading": "Cardiomyopathies",
+        "efo_id": "EFO:0000318",
+        "efo_term": "cardiomyopathy",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006333",
+        "mesh_heading": "Heart Failure",
+        "efo_id": "EFO:0000373",
+        "efo_term": "congestive heart failure",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016403",
+        "mesh_heading": "Lymphoma, Large B-Cell, Diffuse",
+        "efo_id": "EFO:0000403",
+        "efo_term": "diffuse large B-cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D013920",
+        "mesh_heading": "Thrombocythemia, Essential",
+        "efo_id": "EFO:0000479",
+        "efo_term": "essential thrombocythemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D003882",
+        "mesh_heading": "Dermatomyositis",
+        "efo_id": "EFO:0000557",
+        "efo_term": "juvenile dermatomyositis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009369",
+        "mesh_heading": "Neoplasms",
+        "efo_id": "EFO:0000616",
+        "efo_term": "neoplasm",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009447",
+        "mesh_heading": "Neuroblastoma",
+        "efo_id": "EFO:0000621",
+        "efo_term": "neuroblastoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D012509",
+        "mesh_heading": "Sarcoma",
+        "efo_id": "EFO:0000691",
+        "efo_term": "sarcoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008545",
+        "mesh_heading": "Melanoma",
+        "efo_id": "EFO:0000756",
+        "efo_term": "melanoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015658",
+        "mesh_heading": "HIV Infections",
+        "efo_id": "EFO:0000764",
+        "efo_term": "HIV infection",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D054990",
+        "mesh_heading": "Idiopathic Pulmonary Fibrosis",
+        "efo_id": "EFO:0000768",
+        "efo_term": "idiopathic pulmonary fibrosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011087",
+        "mesh_heading": "Polycythemia Vera",
+        "efo_id": "EFO:0002429",
+        "efo_term": "polycythemia vera",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D013953",
+        "mesh_heading": "Thymus Neoplasms",
+        "efo_id": "EFO:0002626",
+        "efo_term": "thymus neoplasm",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D017728",
+        "mesh_heading": "Lymphoma, Large-Cell, Anaplastic",
+        "efo_id": "EFO:0003032",
+        "efo_term": "anaplastic large cell lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D007674",
+        "mesh_heading": "Kidney Diseases",
+        "efo_id": "EFO:0003086",
+        "efo_term": "kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006331",
+        "mesh_heading": "Heart Diseases",
+        "efo_id": "EFO:0003777",
+        "efo_term": "heart disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D010146",
+        "mesh_heading": "Pain",
+        "efo_id": "EFO:0003843",
+        "efo_term": "pain",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D051436",
+        "mesh_heading": "Renal Insufficiency, Chronic",
+        "efo_id": "EFO:0003884",
+        "efo_term": "chronic kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D020529",
+        "mesh_heading": "Multiple Sclerosis, Relapsing-Remitting",
+        "efo_id": "EFO:0003929",
+        "efo_term": "relapsing-remitting multiple sclerosis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D005923",
+        "mesh_heading": "Glomerulosclerosis, Focal Segmental",
+        "efo_id": "EFO:0004236",
+        "efo_term": "focal segmental glomerulosclerosis",
+        "max_phase": "2.0"
+      }
+    ]
+  },
+  "naproxen": {
+    "chembl_id": "CHEMBL154",
+    "indications": [
+      {
+        "mesh_id": "D010146",
+        "mesh_heading": "Pain",
+        "efo_id": "EFO:0003843",
+        "efo_term": "pain",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D018771",
+        "mesh_heading": "Arthralgia",
+        "efo_id": "HP:0002829",
+        "efo_term": "Arthralgia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014627",
+        "mesh_heading": "Vaginitis",
+        "efo_id": "EFO:0005757",
+        "efo_term": "vaginal inflammation",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013167",
+        "mesh_heading": "Spondylitis, Ankylosing",
+        "efo_id": "EFO:0003898",
+        "efo_term": "ankylosing spondylitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D063806",
+        "mesh_heading": "Myalgia",
+        "efo_id": "HP:0003326",
+        "efo_term": "Myalgia",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D020370",
+        "mesh_heading": "Osteoarthritis, Knee",
+        "efo_id": "EFO:0004616",
+        "efo_term": "osteoarthritis, knee",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001171",
+        "mesh_heading": "Arthritis, Juvenile",
+        "efo_id": "EFO:0002609",
+        "efo_term": "juvenile idiopathic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012216",
+        "mesh_heading": "Rheumatic Diseases",
+        "efo_id": "EFO:0005755",
+        "efo_term": "rheumatic disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006073",
+        "mesh_heading": "Gout",
+        "efo_id": "EFO:0004274",
+        "efo_term": "gout",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D004381",
+        "mesh_heading": "Duodenal Ulcer",
+        "efo_id": "EFO:0004607",
+        "efo_term": "duodenal ulcer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015207",
+        "mesh_heading": "Osteoarthritis, Hip",
+        "efo_id": "EFO:1000786",
+        "efo_term": "osteoarthritis, hip",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011471",
+        "mesh_heading": "Prostatic Neoplasms",
+        "efo_id": "EFO:0000673",
+        "efo_term": "prostate adenocarcinoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009437",
+        "mesh_heading": "Neuralgia",
+        "efo_id": "EFO:0005762",
+        "efo_term": "neuropathic pain",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006261",
+        "mesh_heading": "Headache",
+        "efo_id": "HP:0002315",
+        "efo_term": "Headache",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015210",
+        "mesh_heading": "Arthritis, Gouty",
+        "efo_id": "EFO:0004274",
+        "efo_term": "gout",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D059787",
+        "mesh_heading": "Acute Pain",
+        "efo_id": "EFO:0003843",
+        "efo_term": "pain",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013276",
+        "mesh_heading": "Stomach Ulcer",
+        "efo_id": "EFO:0009454",
+        "efo_term": "gastric ulcer",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D010996",
+        "mesh_heading": "Pleural Effusion",
+        "efo_id": "EFO:0009637",
+        "efo_term": "pleural effusion",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D001416",
+        "mesh_heading": "Back Pain",
+        "efo_id": "HP:0003418",
+        "efo_term": "Back pain",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D004412",
+        "mesh_heading": "Dysmenorrhea",
+        "efo_id": "HP:0100607",
+        "efo_term": "Dysmenorrhea",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007249",
+        "mesh_heading": "Inflammation",
+        "efo_id": "MP:0001845",
+        "efo_term": "inflammation",
+        "max_phase": "0.5"
+      },
+      {
+        "mesh_id": "D014098",
+        "mesh_heading": "Toothache",
+        "efo_id": "EFO:0010072",
+        "efo_term": "toothache",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D017116",
+        "mesh_heading": "Low Back Pain",
+        "efo_id": "HP:0003419",
+        "efo_term": "Low back pain",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001943",
+        "mesh_heading": "Breast Neoplasms",
+        "efo_id": "MONDO:0007254",
+        "efo_term": "breast cancer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010437",
+        "mesh_heading": "Peptic Ulcer",
+        "efo_id": "HP:0004398",
+        "efo_term": "Peptic ulcer",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D045169",
+        "mesh_heading": "Severe Acute Respiratory Syndrome",
+        "efo_id": "MONDO:0100096",
+        "efo_term": "COVID-19",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001168",
+        "mesh_heading": "Arthritis",
+        "efo_id": "EFO:0005856",
+        "efo_term": "arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003139",
+        "mesh_heading": "Common Cold",
+        "efo_id": "EFO:0007214",
+        "efo_term": "common cold",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D009120",
+        "mesh_heading": "Muscle Cramp",
+        "efo_id": "EFO:0009846",
+        "efo_term": "muscle cramp",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D005334",
+        "mesh_heading": "Fever",
+        "efo_id": "HP:0001945",
+        "efo_term": "Fever",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002062",
+        "mesh_heading": "Bursitis",
+        "efo_id": "MONDO:0002471",
+        "efo_term": "bursitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013166",
+        "mesh_heading": "Spondylitis",
+        "efo_id": "MONDO:0003937",
+        "efo_term": "spondylitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D052256",
+        "mesh_heading": "Tendinopathy",
+        "efo_id": "MONDO:0004857",
+        "efo_term": "tendinitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014947",
+        "mesh_heading": "Wounds and Injuries",
+        "efo_id": "EFO:0000546",
+        "efo_term": "injury",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D000544",
+        "mesh_heading": "Alzheimer Disease",
+        "efo_id": "MONDO:0004975",
+        "efo_term": "Alzheimer disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010003",
+        "mesh_heading": "Osteoarthritis",
+        "efo_id": "MONDO:0005178",
+        "efo_term": "osteoarthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D008881",
+        "mesh_heading": "Migraine Disorders",
+        "efo_id": "MONDO:0005277",
+        "efo_term": "migraine disorder",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009103",
+        "mesh_heading": "Multiple Sclerosis",
+        "efo_id": "MONDO:0005301",
+        "efo_term": "multiple sclerosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003123",
+        "mesh_heading": "Colorectal Neoplasms, Hereditary Nonpolyposis",
+        "efo_id": "MONDO:0005835",
+        "efo_term": "Lynch syndrome",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D064129",
+        "mesh_heading": "Prostatic Neoplasms, Castration-Resistant",
+        "efo_id": "MONDO:0008315",
+        "efo_term": "prostate cancer",
+        "max_phase": "2.0"
+      }
+    ]
+  },
+  "sulfasalazine": {
+    "chembl_id": "CHEMBL421",
+    "indications": [
+      {
+        "mesh_id": "D013167",
+        "mesh_heading": "Spondylitis, Ankylosing",
+        "efo_id": "EFO:0003898",
+        "efo_term": "ankylosing spondylitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010523",
+        "mesh_heading": "Peripheral Nervous System Diseases",
+        "efo_id": "EFO:0004149",
+        "efo_term": "neuropathy",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D010019",
+        "mesh_heading": "Osteomyelitis",
+        "efo_id": "EFO:0003102",
+        "efo_term": "osteomyelitis",
+        "max_phase": "0.5"
+      },
+      {
+        "mesh_id": "D009325",
+        "mesh_heading": "Nausea",
+        "efo_id": "EFO:0006911",
+        "efo_term": "Chemotherapy-induced nausea and vomiting",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D001171",
+        "mesh_heading": "Arthritis, Juvenile",
+        "efo_id": "EFO:0002609",
+        "efo_term": "juvenile idiopathic arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015209",
+        "mesh_heading": "Cholangitis, Sclerosing",
+        "efo_id": "EFO:0004268",
+        "efo_term": "sclerosing cholangitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D005909",
+        "mesh_heading": "Glioblastoma",
+        "efo_id": "EFO:0000519",
+        "efo_term": "glioblastoma multiforme",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D007415",
+        "mesh_heading": "Intestinal Obstruction",
+        "efo_id": "MONDO:0004565",
+        "efo_term": "intestinal obstruction",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D006976",
+        "mesh_heading": "Hypertension, Pulmonary",
+        "efo_id": "EFO:0001361",
+        "efo_term": "pulmonary arterial hypertension",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D015535",
+        "mesh_heading": "Arthritis, Psoriatic",
+        "efo_id": "EFO:0003778",
+        "efo_term": "psoriatic arthritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003093",
+        "mesh_heading": "Colitis, Ulcerative",
+        "efo_id": "EFO:0000729",
+        "efo_term": "ulcerative colitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D015470",
+        "mesh_heading": "Leukemia, Myeloid, Acute",
+        "efo_id": "EFO:0000222",
+        "efo_term": "acute myeloid leukemia",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D047928",
+        "mesh_heading": "Premature Birth",
+        "efo_id": "EFO:0003917",
+        "efo_term": "premature birth",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010235",
+        "mesh_heading": "Paraganglioma",
+        "efo_id": "EFO:1000453",
+        "efo_term": "Paraganglioma",
+        "max_phase": "1.0"
+      }
+    ]
+  },
+  "azathioprine": {
+    "chembl_id": "CHEMBL1542",
+    "indications": [
+      {
+        "mesh_id": "D009157",
+        "mesh_heading": "Myasthenia Gravis",
+        "efo_id": "EFO:0004991",
+        "efo_term": "Myasthenia gravis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D014657",
+        "mesh_heading": "Vasculitis",
+        "efo_id": "EFO:0006803",
+        "efo_term": "vasculitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003424",
+        "mesh_heading": "Crohn Disease",
+        "efo_id": "EFO:0000384",
+        "efo_term": "Crohn's disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003093",
+        "mesh_heading": "Colitis, Ulcerative",
+        "efo_id": "EFO:0000729",
+        "efo_term": "ulcerative colitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007154",
+        "mesh_heading": "Immune System Diseases",
+        "efo_id": "EFO:0000540",
+        "efo_term": "immune system disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006528",
+        "mesh_heading": "Carcinoma, Hepatocellular",
+        "efo_id": "EFO:0000182",
+        "efo_term": "hepatocellular carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009202",
+        "mesh_heading": "Cardiomyopathies",
+        "efo_id": "EFO:0000318",
+        "efo_term": "cardiomyopathy",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054990",
+        "mesh_heading": "Idiopathic Pulmonary Fibrosis",
+        "efo_id": "EFO:0000768",
+        "efo_term": "idiopathic pulmonary fibrosis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015212",
+        "mesh_heading": "Inflammatory Bowel Diseases",
+        "efo_id": "EFO:0003767",
+        "efo_term": "inflammatory bowel disease",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D008171",
+        "mesh_heading": "Lung Diseases",
+        "efo_id": "EFO:0003818",
+        "efo_term": "lung disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D051436",
+        "mesh_heading": "Renal Insufficiency, Chronic",
+        "efo_id": "EFO:0003884",
+        "efo_term": "chronic kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D005922",
+        "mesh_heading": "Glomerulonephritis, IGA",
+        "efo_id": "EFO:0004194",
+        "efo_term": "IGA glomerulonephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017563",
+        "mesh_heading": "Lung Diseases, Interstitial",
+        "efo_id": "EFO:0004244",
+        "efo_term": "interstitial lung disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009471",
+        "mesh_heading": "Neuromyelitis Optica",
+        "efo_id": "EFO:0004256",
+        "efo_term": "neuromyelitis optica",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006073",
+        "mesh_heading": "Gout",
+        "efo_id": "EFO:0004274",
+        "efo_term": "gout",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010392",
+        "mesh_heading": "Pemphigus",
+        "efo_id": "EFO:0004719",
+        "efo_term": "pemphigus vulgaris",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D056648",
+        "mesh_heading": "Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis",
+        "efo_id": "EFO:0004826",
+        "efo_term": "anti-neutrophil antibody associated vasculitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014890",
+        "mesh_heading": "Granulomatosis with Polyangiitis",
+        "efo_id": "EFO:0005297",
+        "efo_term": "Granulomatosis with Polyangiitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D014581",
+        "mesh_heading": "Urticaria",
+        "efo_id": "EFO:0005531",
+        "efo_term": "urticaria",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D019693",
+        "mesh_heading": "Hepatitis, Autoimmune",
+        "efo_id": "EFO:0005676",
+        "efo_term": "Autoimmune Hepatitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008181",
+        "mesh_heading": "Lupus Nephritis",
+        "efo_id": "EFO:0005761",
+        "efo_term": "lupus nephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D010391",
+        "mesh_heading": "Pemphigoid, Bullous",
+        "efo_id": "EFO:0007187",
+        "efo_term": "bullous pemphigoid",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015267",
+        "mesh_heading": "Churg-Strauss Syndrome",
+        "efo_id": "EFO:0007208",
+        "efo_term": "Churg-Strauss syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D055953",
+        "mesh_heading": "Microscopic Polyangiitis",
+        "efo_id": "EFO:1000784",
+        "efo_term": "microscopic polyangiitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D013625",
+        "mesh_heading": "Takayasu Arteritis",
+        "efo_id": "EFO:1001857",
+        "efo_term": "Takayasu arteritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D004485",
+        "mesh_heading": "Eczema",
+        "efo_id": "HP:0000964",
+        "efo_term": "Eczematoid dermatitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D013921",
+        "mesh_heading": "Thrombocytopenia",
+        "efo_id": "HP:0001873",
+        "efo_term": "Thrombocytopenia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007246",
+        "mesh_heading": "Infertility",
+        "efo_id": "EFO:0000545",
+        "efo_term": "infertility",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D011658",
+        "mesh_heading": "Pulmonary Fibrosis",
+        "efo_id": "EFO:0009448",
+        "efo_term": "pulmonary fibrosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009190",
+        "mesh_heading": "Myelodysplastic Syndromes",
+        "efo_id": "EFO:0000198",
+        "efo_term": "myelodysplastic syndrome",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D015470",
+        "mesh_heading": "Leukemia, Myeloid, Acute",
+        "efo_id": "EFO:0000222",
+        "efo_term": "acute myeloid leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D010392",
+        "mesh_heading": "Pemphigus",
+        "efo_id": "EFO:1000749",
+        "efo_term": "pemphigus",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D004679",
+        "mesh_heading": "Encephalomyelitis",
+        "efo_id": "EFO:0001423",
+        "efo_term": "encephalomyelitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000755",
+        "mesh_heading": "Anemia, Sickle Cell",
+        "efo_id": "MONDO:0011382",
+        "efo_term": "sickle cell anemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009083",
+        "mesh_heading": "Mucopolysaccharidoses",
+        "efo_id": "MONDO:0019249",
+        "efo_term": "mucopolysaccharidosis",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "EFO:0000220",
+        "efo_term": "acute lymphoblastic leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008180",
+        "mesh_heading": "Lupus Erythematosus, Systemic",
+        "efo_id": "MONDO:0007915",
+        "efo_term": "systemic lupus erythematosus",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D051799",
+        "mesh_heading": "Delayed Graft Function",
+        "efo_id": null,
+        "efo_term": null,
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007674",
+        "mesh_heading": "Kidney Diseases",
+        "efo_id": "EFO:0003086",
+        "efo_term": "kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003872",
+        "mesh_heading": "Dermatitis",
+        "efo_id": "MONDO:0002406",
+        "efo_term": "dermatitis",
+        "max_phase": "0.5"
+      }
+    ]
+  },
+  "cyclosporine": {
+    "chembl_id": "CHEMBL160",
+    "indications": [
+      {
+        "mesh_id": "D003876",
+        "mesh_heading": "Dermatitis, Atopic",
+        "efo_id": "EFO:0000274",
+        "efo_term": "atopic eczema",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006526",
+        "mesh_heading": "Hepatitis C",
+        "efo_id": "EFO:0003047",
+        "efo_term": "hepatitis C virus infection",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008223",
+        "mesh_heading": "Lymphoma",
+        "efo_id": "EFO:0000574",
+        "efo_term": "lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000741",
+        "mesh_heading": "Anemia, Aplastic",
+        "efo_id": "HP:0001915",
+        "efo_term": "Aplastic anemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011625",
+        "mesh_heading": "Pterygium",
+        "efo_id": "EFO:0000678",
+        "efo_term": "pterygium",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009190",
+        "mesh_heading": "Myelodysplastic Syndromes",
+        "efo_id": "EFO:0000198",
+        "efo_term": "myelodysplastic syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011565",
+        "mesh_heading": "Psoriasis",
+        "efo_id": "EFO:0000676",
+        "efo_term": "psoriasis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006086",
+        "mesh_heading": "Graft vs Host Disease",
+        "efo_id": "EFO:0004599",
+        "efo_term": "acute graft vs. host disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007918",
+        "mesh_heading": "Leprosy",
+        "efo_id": "EFO:0001054",
+        "efo_term": "leprosy",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009203",
+        "mesh_heading": "Myocardial Infarction",
+        "efo_id": "EFO:0000612",
+        "efo_term": "myocardial infarction",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D029424",
+        "mesh_heading": "Pulmonary Disease, Chronic Obstructive",
+        "efo_id": "EFO:0000341",
+        "efo_term": "chronic obstructive pulmonary disease",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D005923",
+        "mesh_heading": "Glomerulosclerosis, Focal Segmental",
+        "efo_id": "EFO:0004236",
+        "efo_term": "focal segmental glomerulosclerosis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015433",
+        "mesh_heading": "Glomerulonephritis, Membranous",
+        "efo_id": "EFO:0004254",
+        "efo_term": "membranous glomerulonephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003920",
+        "mesh_heading": "Diabetes Mellitus",
+        "efo_id": "EFO:0000400",
+        "efo_term": "diabetes mellitus",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015352",
+        "mesh_heading": "Dry Eye Syndromes",
+        "efo_id": "EFO:1000906",
+        "efo_term": "dry eye syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007154",
+        "mesh_heading": "Immune System Diseases",
+        "efo_id": "EFO:0000540",
+        "efo_term": "immune system disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D051436",
+        "mesh_heading": "Renal Insufficiency, Chronic",
+        "efo_id": "EFO:0003884",
+        "efo_term": "chronic kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003233",
+        "mesh_heading": "Conjunctivitis, Allergic",
+        "efo_id": "EFO:0007141",
+        "efo_term": "allergic conjunctivitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D010518",
+        "mesh_heading": "Periodontitis",
+        "efo_id": "EFO:0000649",
+        "efo_term": "periodontitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D019698",
+        "mesh_heading": "Hepatitis C, Chronic",
+        "efo_id": "EFO:0004220",
+        "efo_term": "chronic hepatitis C virus infection",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017544",
+        "mesh_heading": "Aortic Aneurysm, Abdominal",
+        "efo_id": "EFO:0004214",
+        "efo_term": "Abdominal Aortic Aneurysm",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015470",
+        "mesh_heading": "Leukemia, Myeloid, Acute",
+        "efo_id": "EFO:0000222",
+        "efo_term": "acute myeloid leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D016553",
+        "mesh_heading": "Purpura, Thrombocytopenic, Idiopathic",
+        "efo_id": "EFO:0007160",
+        "efo_term": "autoimmune thrombocytopenic purpura",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D058186",
+        "mesh_heading": "Acute Kidney Injury",
+        "efo_id": "HP:0001919",
+        "efo_term": "Acute kidney injury",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D001989",
+        "mesh_heading": "Bronchiolitis Obliterans",
+        "efo_id": "EFO:0007183",
+        "efo_term": "bronchiolitis obliterans",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015451",
+        "mesh_heading": "Leukemia, Lymphocytic, Chronic, B-Cell",
+        "efo_id": "EFO:0000095",
+        "efo_term": "chronic lymphocytic leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006528",
+        "mesh_heading": "Carcinoma, Hepatocellular",
+        "efo_id": "EFO:0000182",
+        "efo_term": "hepatocellular carcinoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006689",
+        "mesh_heading": "Hodgkin Disease",
+        "efo_id": "EFO:0000183",
+        "efo_term": "Hodgkins lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "EFO:0000220",
+        "efo_term": "acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D015464",
+        "mesh_heading": "Leukemia, Myelogenous, Chronic, BCR-ABL Positive",
+        "efo_id": "EFO:0000339",
+        "efo_term": "chronic myelogenous leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008545",
+        "mesh_heading": "Melanoma",
+        "efo_id": "EFO:0000389",
+        "efo_term": "cutaneous melanoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D007239",
+        "mesh_heading": "Infections",
+        "efo_id": "EFO:0000544",
+        "efo_term": "infection",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D003882",
+        "mesh_heading": "Dermatomyositis",
+        "efo_id": "EFO:0000557",
+        "efo_term": "juvenile dermatomyositis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D007938",
+        "mesh_heading": "Leukemia",
+        "efo_id": "EFO:0000565",
+        "efo_term": "leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009369",
+        "mesh_heading": "Neoplasms",
+        "efo_id": "EFO:0000616",
+        "efo_term": "neoplasm",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009447",
+        "mesh_heading": "Neuroblastoma",
+        "efo_id": "EFO:0000621",
+        "efo_term": "neuroblastoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D002292",
+        "mesh_heading": "Carcinoma, Renal Cell",
+        "efo_id": "EFO:0000681",
+        "efo_term": "renal cell carcinoma",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D001172",
+        "mesh_heading": "Arthritis, Rheumatoid",
+        "efo_id": "EFO:0000685",
+        "efo_term": "rheumatoid arthritis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D012509",
+        "mesh_heading": "Sarcoma",
+        "efo_id": "EFO:0000691",
+        "efo_term": "sarcoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015658",
+        "mesh_heading": "HIV Infections",
+        "efo_id": "EFO:0000764",
+        "efo_term": "HIV infection",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009101",
+        "mesh_heading": "Multiple Myeloma",
+        "efo_id": "EFO:0001378",
+        "efo_term": "multiple myeloma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008107",
+        "mesh_heading": "Liver Diseases",
+        "efo_id": "EFO:0001421",
+        "efo_term": "liver disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D019337",
+        "mesh_heading": "Hematologic Neoplasms",
+        "efo_id": "EFO:0001642",
+        "efo_term": "lymphoid neoplasm",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006331",
+        "mesh_heading": "Heart Diseases",
+        "efo_id": "EFO:0003777",
+        "efo_term": "heart disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008171",
+        "mesh_heading": "Lung Diseases",
+        "efo_id": "EFO:0003818",
+        "efo_term": "lung disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D013262",
+        "mesh_heading": "Stevens-Johnson Syndrome",
+        "efo_id": "EFO:0004276",
+        "efo_term": "Stevens-Johnson syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054556",
+        "mesh_heading": "Venous Thromboembolism",
+        "efo_id": "EFO:0004286",
+        "efo_term": "venous thromboembolism",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D014581",
+        "mesh_heading": "Urticaria",
+        "efo_id": "EFO:0005531",
+        "efo_term": "urticaria",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D019693",
+        "mesh_heading": "Hepatitis, Autoimmune",
+        "efo_id": "EFO:0005676",
+        "efo_term": "Autoimmune Hepatitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008181",
+        "mesh_heading": "Lupus Nephritis",
+        "efo_id": "EFO:0005761",
+        "efo_term": "lupus nephritis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008228",
+        "mesh_heading": "Lymphoma, Non-Hodgkin",
+        "efo_id": "EFO:0005952",
+        "efo_term": "non-Hodgkins lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000741",
+        "mesh_heading": "Anemia, Aplastic",
+        "efo_id": "EFO:0006927",
+        "efo_term": "severe aplastic anemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001228",
+        "mesh_heading": "Aspergillosis",
+        "efo_id": "EFO:0007157",
+        "efo_term": "aspergillosis",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D007946",
+        "mesh_heading": "Leukemia, Mast-Cell",
+        "efo_id": "EFO:0007359",
+        "efo_term": "mast-cell leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015493",
+        "mesh_heading": "Paraparesis, Tropical Spastic",
+        "efo_id": "EFO:0007527",
+        "efo_term": "tropical spastic paraparesis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D054403",
+        "mesh_heading": "Leukemia, Prolymphocytic, B-Cell",
+        "efo_id": "EFO:1000102",
+        "efo_term": "B-Cell Prolymphocytic Leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015461",
+        "mesh_heading": "Leukemia, Prolymphocytic, T-Cell",
+        "efo_id": "EFO:1000560",
+        "efo_term": "T-Cell Prolymphocytic Leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D016483",
+        "mesh_heading": "Lymphoma, AIDS-Related",
+        "efo_id": "EFO:1001365",
+        "efo_term": "Lymphoma, AIDS-Related",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D004485",
+        "mesh_heading": "Eczema",
+        "efo_id": "HP:0000964",
+        "efo_term": "Eczematoid dermatitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017086",
+        "mesh_heading": "beta-Thalassemia",
+        "efo_id": "Orphanet:848",
+        "efo_term": "Beta-thalassemia",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D007249",
+        "mesh_heading": "Inflammation",
+        "efo_id": "MP:0001845",
+        "efo_term": "inflammation",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D002051",
+        "mesh_heading": "Burkitt Lymphoma",
+        "efo_id": "EFO:0000309",
+        "efo_term": "Burkitts lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D016403",
+        "mesh_heading": "Lymphoma, Large B-Cell, Diffuse",
+        "efo_id": "EFO:0000403",
+        "efo_term": "diffuse large B-cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001932",
+        "mesh_heading": "Brain Neoplasms",
+        "efo_id": "EFO:0003833",
+        "efo_term": "brain neoplasm",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D018856",
+        "mesh_heading": "Cystitis, Interstitial",
+        "efo_id": "EFO:0008507",
+        "efo_term": "interstitial cystitis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D008258",
+        "mesh_heading": "Waldenstrom Macroglobulinemia",
+        "efo_id": "EFO:0009441",
+        "efo_term": "Waldenstrom macroglobulinemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D006323",
+        "mesh_heading": "Heart Arrest",
+        "efo_id": "EFO:0009492",
+        "efo_term": "cardiac arrest",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009205",
+        "mesh_heading": "Myocarditis",
+        "efo_id": "EFO:0009609",
+        "efo_term": "myocarditis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009362",
+        "mesh_heading": "Neoplasm Metastasis",
+        "efo_id": "EFO:0009708",
+        "efo_term": "metastasis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D012751",
+        "mesh_heading": "Sezary Syndrome",
+        "efo_id": "EFO:1000785",
+        "efo_term": "Sezary's disease",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D009182",
+        "mesh_heading": "Mycosis Fungoides",
+        "efo_id": "EFO:1001051",
+        "efo_term": "mycosis fungoides",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D014605",
+        "mesh_heading": "Uveitis",
+        "efo_id": "EFO:1001231",
+        "efo_term": "uveitis",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D018357",
+        "mesh_heading": "Respiratory Syncytial Virus Infections",
+        "efo_id": "EFO:1001413",
+        "efo_term": "Respiratory Syncytial Virus Infection",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D020522",
+        "mesh_heading": "Lymphoma, Mantle-Cell",
+        "efo_id": "EFO:1001469",
+        "efo_term": "Mantle cell lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D051437",
+        "mesh_heading": "Renal Insufficiency",
+        "efo_id": "EFO:1002048",
+        "efo_term": "kidney failure",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009220",
+        "mesh_heading": "Myositis",
+        "efo_id": "EFO:0000783",
+        "efo_term": "myositis",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D009196",
+        "mesh_heading": "Myeloproliferative Disorders",
+        "efo_id": "EFO:0002428",
+        "efo_term": "chronic myeloproliferative disorder",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D007674",
+        "mesh_heading": "Kidney Diseases",
+        "efo_id": "EFO:0003086",
+        "efo_term": "kidney disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D005128",
+        "mesh_heading": "Eye Diseases",
+        "efo_id": "EFO:0003966",
+        "efo_term": "eye disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007766",
+        "mesh_heading": "Lacrimal Apparatus Diseases",
+        "efo_id": "HP:0009926",
+        "efo_term": "Epiphora",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "MONDO:0000870",
+        "efo_term": "childhood acute lymphoblastic leukemia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D054198",
+        "mesh_heading": "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+        "efo_id": "MONDO:0000873",
+        "efo_term": "lymphoblastic lymphoma",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D009503",
+        "mesh_heading": "Neutropenia",
+        "efo_id": "MONDO:0001475",
+        "efo_term": "neutropenia",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D012010",
+        "mesh_heading": "Red-Cell Aplasia, Pure",
+        "efo_id": "MONDO:0001705",
+        "efo_term": "pure red-cell aplasia",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D005185",
+        "mesh_heading": "Fallopian Tube Neoplasms",
+        "efo_id": "MONDO:0002158",
+        "efo_term": "fallopian tube cancer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D007680",
+        "mesh_heading": "Kidney Neoplasms",
+        "efo_id": "MONDO:0002367",
+        "efo_term": "kidney cancer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D012878",
+        "mesh_heading": "Skin Neoplasms",
+        "efo_id": "MONDO:0002898",
+        "efo_term": "skin cancer",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D001943",
+        "mesh_heading": "Breast Neoplasms",
+        "efo_id": "MONDO:0007254",
+        "efo_term": "breast cancer",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D010051",
+        "mesh_heading": "Ovarian Neoplasms",
+        "efo_id": "MONDO:0008170",
+        "efo_term": "ovarian cancer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D064129",
+        "mesh_heading": "Prostatic Neoplasms, Castration-Resistant",
+        "efo_id": "MONDO:0008315",
+        "efo_term": "prostate cancer",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006086",
+        "mesh_heading": "Graft vs Host Disease",
+        "efo_id": "MONDO:0013730",
+        "efo_term": "graft versus host disease",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D051359",
+        "mesh_heading": "Lymphohistiocytosis, Hemophagocytic",
+        "efo_id": "MONDO:0015540",
+        "efo_term": "hemophagocytic syndrome",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D011697",
+        "mesh_heading": "Purpura, Thrombotic Thrombocytopenic",
+        "efo_id": "MONDO:0018896",
+        "efo_term": "thrombotic thrombocytopenic purpura",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D008224",
+        "mesh_heading": "Lymphoma, Follicular",
+        "efo_id": "MONDO:0018906",
+        "efo_term": "follicular lymphoma",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D054066",
+        "mesh_heading": "Leukemia, Large Granular Lymphocytic",
+        "efo_id": "MONDO:0019469",
+        "efo_term": "T-cell large granular lymphocyte leukemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D018302",
+        "mesh_heading": "Neoplasms, Neuroepithelial",
+        "efo_id": "MONDO:0021193",
+        "efo_term": "neuroepithelial neoplasm",
+        "max_phase": "0.5"
+      },
+      {
+        "mesh_id": "D001930",
+        "mesh_heading": "Brain Injuries",
+        "efo_id": "MONDO:0043510",
+        "efo_term": "brain injury",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D045169",
+        "mesh_heading": "Severe Acute Respiratory Syndrome",
+        "efo_id": "EFO:0000694",
+        "efo_term": "severe acute respiratory syndrome",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D015427",
+        "mesh_heading": "Reperfusion Injury",
+        "efo_id": "EFO:0002687",
+        "efo_term": "ischemia reperfusion injury",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D001528",
+        "mesh_heading": "Behcet Syndrome",
+        "efo_id": "EFO:0003780",
+        "efo_term": "Behcet's syndrome",
+        "max_phase": "3.0"
+      }
+    ]
+  },
+  "tacrolimus": {
+    "chembl_id": "CHEMBL3989887",
+    "indications": [
+      {
+        "mesh_id": "D004485",
+        "mesh_heading": "Eczema",
+        "efo_id": "HP:0000964",
+        "efo_term": "Eczematoid dermatitis",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D007154",
+        "mesh_heading": "Immune System Diseases",
+        "efo_id": "EFO:0000540",
+        "efo_term": "immune system disease",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D003876",
+        "mesh_heading": "Dermatitis, Atopic",
+        "efo_id": "EFO:0000274",
+        "efo_term": "atopic eczema",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D006086",
+        "mesh_heading": "Graft vs Host Disease",
+        "efo_id": "EFO:0004599",
+        "efo_term": "acute graft vs. host disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D003233",
+        "mesh_heading": "Conjunctivitis, Allergic",
+        "efo_id": "EFO:0007141",
+        "efo_term": "allergic conjunctivitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D017676",
+        "mesh_heading": "Lichen Planus, Oral",
+        "efo_id": "EFO:0008517",
+        "efo_term": "oral lichen planus",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D016030",
+        "mesh_heading": "Kidney Transplantation",
+        "efo_id": "EFO:0010134",
+        "efo_term": "kidney transplant",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D016031",
+        "mesh_heading": "Liver Transplantation",
+        "efo_id": "EFO:0010682",
+        "efo_term": "liver transplant",
+        "max_phase": "4.0"
+      },
+      {
+        "mesh_id": "D013789",
+        "mesh_heading": "Thalassemia",
+        "efo_id": "EFO:1001996",
+        "efo_term": "Thalassemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D000741",
+        "mesh_heading": "Anemia, Aplastic",
+        "efo_id": "HP:0001915",
+        "efo_term": "Aplastic anemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D007637",
+        "mesh_heading": "Keratoconjunctivitis",
+        "efo_id": "MONDO:0004768",
+        "efo_term": "keratoconjunctivitis",
+        "max_phase": "3.0"
+      },
+      {
+        "mesh_id": "D000755",
+        "mesh_heading": "Anemia, Sickle Cell",
+        "efo_id": "MONDO:0011382",
+        "efo_term": "sickle cell anemia",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D006086",
+        "mesh_heading": "Graft vs Host Disease",
+        "efo_id": "MONDO:0013730",
+        "efo_term": "graft versus host disease",
+        "max_phase": "2.0"
+      },
+      {
+        "mesh_id": "D019337",
+        "mesh_heading": "Hematologic Neoplasms",
+        "efo_id": "MONDO:0044881",
+        "efo_term": "hematopoietic and lymphoid cell neoplasm",
+        "max_phase": "1.0"
+      },
+      {
+        "mesh_id": "D051799",
+        "mesh_heading": "Delayed Graft Function",
+        "efo_id": null,
+        "efo_term": null,
+        "max_phase": "4.0"
+      }
+    ]
+  }
+}

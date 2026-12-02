@@ -1,0 +1,154 @@
+[
+  {
+    "pmid": "32678530",
+    "fragment": "Dexamethasone",
+    "drug": "dexamethasone",
+    "context": "covid",
+    "citation": "RECOVERY Collaborative Group, N Engl J Med 2021.",
+    "title": "Dexamethasone in Hospitalized Patients with Covid-19."
+  },
+  {
+    "pmid": "28845751",
+    "fragment": "Canakinumab",
+    "drug": "canakinumab",
+    "context": "prior_mi",
+    "citation": "Ridker et al., N Engl J Med 2017.",
+    "title": "Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease."
+  },
+  {
+    "pmid": "18358926",
+    "fragment": "tocilizumab",
+    "drug": "tocilizumab",
+    "context": "ra",
+    "citation": "Smolen et al., Lancet 2008.",
+    "title": "Effect of interleukin-6 receptor inhibition with tocilizumab in patients with rheumatoid arthritis (OPTION study): a double-blind, placebo-controlled, randomised trial."
+  },
+  {
+    "pmid": "22873531",
+    "fragment": "Tofacitinib",
+    "drug": "tofacitinib",
+    "context": "ra",
+    "citation": "Fleischmann et al., N Engl J Med 2012.",
+    "title": "Tofacitinib or adalimumab versus placebo in rheumatoid arthritis."
+  },
+  {
+    "pmid": "25007392",
+    "fragment": "Secukinumab",
+    "drug": "secukinumab",
+    "context": "psoriasis",
+    "citation": "Langley et al., N Engl J Med 2014.",
+    "title": "Secukinumab in plaque psoriasis--results of two phase 3 trials."
+  },
+  {
+    "pmid": "27690741",
+    "fragment": "Dupilumab",
+    "drug": "dupilumab",
+    "context": "ad",
+    "citation": "Simpson et al., N Engl J Med 2016.",
+    "title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis."
+  },
+  {
+    "pmid": "23964932",
+    "fragment": "Vedolizumab",
+    "drug": "vedolizumab",
+    "context": "ibd",
+    "citation": "Feagan et al., N Engl J Med 2013.",
+    "title": "Vedolizumab as induction and maintenance therapy for ulcerative colitis."
+  },
+  {
+    "pmid": "31851795",
+    "fragment": "Anifrolumab",
+    "drug": "anifrolumab",
+    "context": "sle",
+    "citation": "Morand et al., N Engl J Med 2020.",
+    "title": "Trial of Anifrolumab in Active Systemic Lupus Erythematosus."
+  },
+  {
+    "pmid": "35081280",
+    "fragment": "Tofacitinib",
+    "drug": "tofacitinib",
+    "context": "ra",
+    "citation": "Ytterberg et al., N Engl J Med 2022.",
+    "title": "Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis."
+  },
+  {
+    "pmid": "22375971",
+    "fragment": "Ruxolitinib",
+    "drug": "ruxolitinib",
+    "context": "mf",
+    "citation": "Verstovsek et al., N Engl J Med 2012.",
+    "title": "A double-blind, placebo-controlled trial of ruxolitinib for myelofibrosis."
+  },
+  {
+    "pmid": "18486739",
+    "fragment": "Ustekinumab",
+    "drug": "ustekinumab",
+    "context": "psoriasis",
+    "citation": "Leonardi et al., Lancet 2008.",
+    "title": "Efficacy and safety of ustekinumab, a human interleukin-12/23 monoclonal antibody, in patients with psoriasis: 76-week results from a randomised, double-blind, placebo-controlled trial (PHOENIX 1)."
+  },
+  {
+    "pmid": "19494217",
+    "fragment": "Canakinumab",
+    "drug": "canakinumab",
+    "context": "caps",
+    "citation": "Lachmann et al., N Engl J Med 2009.",
+    "title": "Use of canakinumab in the cryopyrin-associated periodic syndrome."
+  },
+  {
+    "pmid": "27299809",
+    "fragment": "Ixekizumab",
+    "drug": "ixekizumab",
+    "context": "psoriasis",
+    "citation": "Gordon et al., N Engl J Med 2016.",
+    "title": "Phase 3 Trials of Ixekizumab in Moderate-to-Severe Plaque Psoriasis."
+  },
+  {
+    "pmid": "33979488",
+    "fragment": "Tezepelumab",
+    "drug": "tezepelumab",
+    "context": "asthma",
+    "citation": "Menzies-Gow et al., N Engl J Med 2021.",
+    "title": "Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma."
+  },
+  {
+    "pmid": "32374962",
+    "fragment": "Emapalumab",
+    "drug": "emapalumab",
+    "context": "hlh",
+    "citation": "Locatelli et al., N Engl J Med 2020.",
+    "title": "Emapalumab in Children with Primary Hemophagocytic Lymphohistiocytosis."
+  },
+  {
+    "pmid": "25199059",
+    "fragment": "Mepolizumab",
+    "drug": "mepolizumab",
+    "context": "asthma",
+    "citation": "Ortega et al., N Engl J Med 2014.",
+    "title": "Mepolizumab treatment in patients with severe eosinophilic asthma."
+  },
+  {
+    "pmid": "28199814",
+    "fragment": "Baricitinib",
+    "drug": "baricitinib",
+    "context": "ra",
+    "citation": "Taylor et al., N Engl J Med 2017.",
+    "title": "Baricitinib versus Placebo or Adalimumab in Rheumatoid Arthritis."
+  },
+  {
+    "pmid": "29782217",
+    "fragment": "Dupilumab",
+    "drug": "dupilumab",
+    "context": "asthma",
+    "citation": "Castro et al., N Engl J Med 2018.",
+    "title": "Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma."
+  },
+  {
+    "pmid": "27609406",
+    "fragment": "Benralizumab",
+    "drug": "benralizumab",
+    "context": "asthma",
+    "citation": "Bleecker et al., Lancet 2016.",
+    "title": "Benralizumab, an anti-interleukin-5 receptor \u03b1 monoclonal antibody, as add-on treatment for patients with severe, uncontrolled, eosinophilic asthma (CALIMA): a randomised, double-blind, placebo-controlled phase 3 trial."
+  }
+]

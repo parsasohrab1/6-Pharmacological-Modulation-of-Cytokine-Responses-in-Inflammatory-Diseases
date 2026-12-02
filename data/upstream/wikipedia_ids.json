@@ -1,0 +1,299 @@
+{
+  "abatacept": {
+    "wikipedia": "Abatacept",
+    "chembl_id": "CHEMBL1201823",
+    "drugbank_id": "DB01281",
+    "kegg_drug": "D03203",
+    "pubchem_cid": null
+  },
+  "adalimumab": {
+    "wikipedia": "Adalimumab",
+    "chembl_id": "CHEMBL1201580",
+    "drugbank_id": "DB00051",
+    "kegg_drug": "D02597",
+    "pubchem_cid": null
+  },
+  "anakinra": {
+    "wikipedia": "Anakinra",
+    "chembl_id": "CHEMBL1201570",
+    "drugbank_id": "DB00026",
+    "kegg_drug": "D02934",
+    "pubchem_cid": null
+  },
+  "anifrolumab": {
+    "wikipedia": "Anifrolumab",
+    "chembl_id": "CHEMBL2364653",
+    "drugbank_id": "DB11976",
+    "kegg_drug": "D11082",
+    "pubchem_cid": null
+  },
+  "aspirin": {
+    "wikipedia": "Aspirin",
+    "chembl_id": "CHEMBL25",
+    "drugbank_id": "DB00945",
+    "kegg_drug": "D00109",
+    "pubchem_cid": "2244"
+  },
+  "azathioprine": {
+    "wikipedia": "Azathioprine",
+    "chembl_id": "CHEMBL1542",
+    "drugbank_id": "DB00993",
+    "kegg_drug": "D00238",
+    "pubchem_cid": "2265"
+  },
+  "baricitinib": {
+    "wikipedia": "Baricitinib",
+    "chembl_id": "CHEMBL2105759",
+    "drugbank_id": "DB11817",
+    "kegg_drug": "D10308",
+    "pubchem_cid": "44205240"
+  },
+  "basiliximab": {
+    "wikipedia": "Basiliximab",
+    "chembl_id": "CHEMBL1201439",
+    "drugbank_id": "DB00074",
+    "kegg_drug": "D03058",
+    "pubchem_cid": null
+  },
+  "benralizumab": {
+    "wikipedia": "Benralizumab",
+    "chembl_id": "CHEMBL1742991",
+    "drugbank_id": "DB12023",
+    "kegg_drug": "D09874",
+    "pubchem_cid": null
+  },
+  "brodalumab": {
+    "wikipedia": "Brodalumab",
+    "chembl_id": "CHEMBL1742996",
+    "drugbank_id": "DB11776",
+    "kegg_drug": "D10061",
+    "pubchem_cid": null
+  },
+  "canakinumab": {
+    "wikipedia": "Canakinumab",
+    "chembl_id": "CHEMBL1201834",
+    "drugbank_id": "DB06168",
+    "kegg_drug": "D09315",
+    "pubchem_cid": null
+  },
+  "tofacitinib": {
+    "pubchem_cid": "9926791",
+    "drugbank_id": "DB08895",
+    "wikipedia": null
+  },
+  "upadacitinib": {
+    "pubchem_cid": "58557659",
+    "drugbank_id": "DB15091",
+    "wikipedia": null
+  },
+  "ruxolitinib": {
+    "pubchem_cid": "25126798",
+    "drugbank_id": "DB08877",
+    "wikipedia": null
+  },
+  "filgotinib": {
+    "pubchem_cid": "49831257",
+    "drugbank_id": "DB14845",
+    "wikipedia": null
+  },
+  "dexamethasone": {
+    "pubchem_cid": "5743",
+    "drugbank_id": "DB01234",
+    "wikipedia": null
+  },
+  "ibuprofen": {
+    "pubchem_cid": "3672",
+    "drugbank_id": "DB01050",
+    "wikipedia": null
+  },
+  "celecoxib": {
+    "pubchem_cid": "2662",
+    "drugbank_id": "DB00482",
+    "wikipedia": null
+  },
+  "hydroxychloroquine": {
+    "pubchem_cid": "3652",
+    "drugbank_id": "DB01611",
+    "wikipedia": null
+  },
+  "leflunomide": {
+    "pubchem_cid": "3899",
+    "drugbank_id": "DB01097",
+    "wikipedia": null
+  },
+  "methotrexate": {
+    "pubchem_cid": "126941",
+    "drugbank_id": "DB00563",
+    "wikipedia": null
+  },
+  "prednisolone": {
+    "pubchem_cid": "5755",
+    "drugbank_id": "DB00860",
+    "wikipedia": null
+  },
+  "prednisone": {
+    "pubchem_cid": "5865",
+    "drugbank_id": "DB00635",
+    "wikipedia": null
+  },
+  "naproxen": {
+    "pubchem_cid": "156391",
+    "drugbank_id": "DB00788",
+    "wikipedia": null
+  },
+  "sulfasalazine": {
+    "pubchem_cid": "5339",
+    "drugbank_id": "DB00795",
+    "wikipedia": null
+  },
+  "cyclosporine": {
+    "pubchem_cid": "5284373",
+    "drugbank_id": "DB00091",
+    "wikipedia": null
+  },
+  "tacrolimus": {
+    "pubchem_cid": "445643",
+    "drugbank_id": "DB00864",
+    "wikipedia": null
+  },
+  "certolizumab": {
+    "wikipedia": "Certolizumab pegol",
+    "chembl_id": "CHEMBL1201831",
+    "drugbank_id": "DB08904",
+    "kegg_drug": "D03441",
+    "pubchem_cid": null
+  },
+  "dupilumab": {
+    "wikipedia": "Dupilumab",
+    "chembl_id": "CHEMBL2108675",
+    "drugbank_id": "DB12159",
+    "kegg_drug": "D10354",
+    "pubchem_cid": null
+  },
+  "emapalumab": {
+    "wikipedia": "Emapalumab",
+    "chembl_id": "CHEMBL3989977",
+    "drugbank_id": "DB14724",
+    "kegg_drug": "D11120",
+    "pubchem_cid": null
+  },
+  "etanercept": {
+    "wikipedia": "Etanercept",
+    "chembl_id": "CHEMBL1201572",
+    "drugbank_id": "DB00005",
+    "kegg_drug": "D00742",
+    "pubchem_cid": null
+  },
+  "golimumab": {
+    "wikipedia": "Golimumab",
+    "chembl_id": "CHEMBL1201833",
+    "drugbank_id": "DB06674",
+    "kegg_drug": "D04358",
+    "pubchem_cid": null
+  },
+  "guselkumab": {
+    "wikipedia": "Guselkumab",
+    "chembl_id": "CHEMBL2364648",
+    "drugbank_id": "DB11834",
+    "kegg_drug": "D10438",
+    "pubchem_cid": null
+  },
+  "infliximab": {
+    "wikipedia": "Infliximab",
+    "chembl_id": "CHEMBL1201581",
+    "drugbank_id": "DB00065",
+    "kegg_drug": "D02598",
+    "pubchem_cid": null
+  },
+  "ixekizumab": {
+    "wikipedia": "Ixekizumab",
+    "chembl_id": "CHEMBL1743034",
+    "drugbank_id": "DB11569",
+    "kegg_drug": "D10071",
+    "pubchem_cid": null
+  },
+  "mepolizumab": {
+    "wikipedia": "Mepolizumab",
+    "chembl_id": "CHEMBL2108429",
+    "drugbank_id": "DB06612",
+    "kegg_drug": "D04923",
+    "pubchem_cid": null
+  },
+  "natalizumab": {
+    "wikipedia": "Natalizumab",
+    "chembl_id": "CHEMBL1201607",
+    "drugbank_id": "DB00108",
+    "kegg_drug": "D06886",
+    "pubchem_cid": null
+  },
+  "risankizumab": {
+    "wikipedia": "Risankizumab",
+    "chembl_id": "CHEMBL3990029",
+    "drugbank_id": "DB14762",
+    "kegg_drug": "D11052",
+    "pubchem_cid": null
+  },
+  "rituximab": {
+    "wikipedia": "Rituximab",
+    "chembl_id": "CHEMBL1201576",
+    "drugbank_id": "DB00073",
+    "kegg_drug": "D02994",
+    "pubchem_cid": null
+  },
+  "sarilumab": {
+    "wikipedia": "Sarilumab",
+    "chembl_id": "CHEMBL2108730",
+    "drugbank_id": null,
+    "kegg_drug": "D10161",
+    "pubchem_cid": null
+  },
+  "secukinumab": {
+    "wikipedia": "Secukinumab",
+    "chembl_id": "CHEMBL1743068",
+    "drugbank_id": "DB09029",
+    "kegg_drug": "D09967",
+    "pubchem_cid": null
+  },
+  "siltuximab": {
+    "wikipedia": "Siltuximab",
+    "chembl_id": "CHEMBL1743070",
+    "drugbank_id": "DB09036",
+    "kegg_drug": "D09669",
+    "pubchem_cid": null
+  },
+  "tezepelumab": {
+    "wikipedia": "Tezepelumab",
+    "chembl_id": "CHEMBL3707229",
+    "drugbank_id": "DB15090",
+    "kegg_drug": "D11771",
+    "pubchem_cid": null
+  },
+  "tocilizumab": {
+    "wikipedia": "Tocilizumab",
+    "chembl_id": "CHEMBL1237022",
+    "drugbank_id": "DB06273",
+    "kegg_drug": "D02596",
+    "pubchem_cid": null
+  },
+  "tralokinumab": {
+    "wikipedia": "Tralokinumab",
+    "chembl_id": "CHEMBL1743081",
+    "drugbank_id": "DB12169",
+    "kegg_drug": "D09979",
+    "pubchem_cid": null
+  },
+  "ustekinumab": {
+    "wikipedia": "Ustekinumab",
+    "chembl_id": "CHEMBL1201835",
+    "drugbank_id": "DB05679",
+    "kegg_drug": "D09214",
+    "pubchem_cid": null
+  },
+  "vedolizumab": {
+    "wikipedia": "Vedolizumab",
+    "chembl_id": "CHEMBL1743087",
+    "drugbank_id": "DB09033",
+    "kegg_drug": "D08083",
+    "pubchem_cid": null
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "tofacitinib": {
+    "queried_chembl_id": "CHEMBL2103743",
+    "pref_name": "TOFACITINIB CITRATE",
+    "parent": "CHEMBL221959",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Janus Kinase (JAK) inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2363062",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL2103743",
+        "parent_molecule_chembl_id": "CHEMBL221959"
+      }
+    ]
+  },
+  "ruxolitinib": {
+    "queried_chembl_id": "CHEMBL1795071",
+    "pref_name": "RUXOLITINIB PHOSPHATE",
+    "parent": "CHEMBL1789941",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Tyrosine-protein kinase JAK1 inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2835",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1795071",
+        "parent_molecule_chembl_id": "CHEMBL1789941"
+      },
+      {
+        "mechanism_of_action": "Tyrosine-protein kinase JAK2 inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2971",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1795071",
+        "parent_molecule_chembl_id": "CHEMBL1789941"
+      }
+    ]
+  },
+  "upadacitinib": {
+    "queried_chembl_id": "CHEMBL5315119",
+    "pref_name": "UPADACITINIB HEMIHYDRATE",
+    "parent": "CHEMBL3622821",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Tyrosine-protein kinase TYK2 inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL3553",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL5315119",
+        "parent_molecule_chembl_id": "CHEMBL3622821"
+      },
+      {
+        "mechanism_of_action": "Tyrosine-protein kinase JAK3 inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2148",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL5315119",
+        "parent_molecule_chembl_id": "CHEMBL3622821"
+      },
+      {
+        "mechanism_of_action": "Tyrosine-protein kinase JAK2 inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2971",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL5315119",
+        "parent_molecule_chembl_id": "CHEMBL3622821"
+      },
+      {
+        "mechanism_of_action": "Tyrosine-protein kinase JAK1 inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2835",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL5315119",
+        "parent_molecule_chembl_id": "CHEMBL3622821"
+      }
+    ]
+  },
+  "hydroxychloroquine": {
+    "queried_chembl_id": "CHEMBL1690",
+    "pref_name": "HYDROXYCHLOROQUINE SULFATE",
+    "parent": "CHEMBL1535",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Ferriprotoporphyrin IX inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL613897",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1690",
+        "parent_molecule_chembl_id": "CHEMBL1535"
+      },
+      {
+        "mechanism_of_action": "Toll-like receptor 7 antagonist",
+        "action_type": "ANTAGONIST",
+        "target_chembl_id": "CHEMBL5936",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1690",
+        "parent_molecule_chembl_id": "CHEMBL1535"
+      },
+      {
+        "mechanism_of_action": "Toll-like receptor 9 antagonist",
+        "action_type": "ANTAGONIST",
+        "target_chembl_id": "CHEMBL5804",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1690",
+        "parent_molecule_chembl_id": "CHEMBL1535"
+      }
+    ]
+  },
+  "methotrexate": {
+    "queried_chembl_id": "CHEMBL34259",
+    "pref_name": "METHOTREXATE",
+    "parent": "CHEMBL34259",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Dihydrofolate reductase inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL202",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL34259",
+        "parent_molecule_chembl_id": "CHEMBL34259"
+      }
+    ]
+  },
+  "prednisolone": {
+    "queried_chembl_id": "CHEMBL131",
+    "pref_name": "PREDNISOLONE",
+    "parent": "CHEMBL131",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Glucocorticoid receptor agonist",
+        "action_type": "AGONIST",
+        "target_chembl_id": "CHEMBL2034",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL131",
+        "parent_molecule_chembl_id": "CHEMBL131"
+      }
+    ]
+  },
+  "prednisone": {
+    "queried_chembl_id": "CHEMBL635",
+    "pref_name": "PREDNISONE",
+    "parent": "CHEMBL635",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Glucocorticoid receptor agonist",
+        "action_type": "AGONIST",
+        "target_chembl_id": "CHEMBL2034",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL635",
+        "parent_molecule_chembl_id": "CHEMBL635"
+      }
+    ]
+  },
+  "naproxen": {
+    "queried_chembl_id": "CHEMBL154",
+    "pref_name": "NAPROXEN",
+    "parent": "CHEMBL154",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Cyclooxygenase inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2094253",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL154",
+        "parent_molecule_chembl_id": "CHEMBL154"
+      }
+    ]
+  },
+  "sulfasalazine": {
+    "queried_chembl_id": "CHEMBL421",
+    "pref_name": "SULFASALAZINE",
+    "parent": "CHEMBL421",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Arachidonate 5-lipoxygenase inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL215",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL421",
+        "parent_molecule_chembl_id": "CHEMBL421"
+      },
+      {
+        "mechanism_of_action": "Cyclooxygenase inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2094253",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL421",
+        "parent_molecule_chembl_id": "CHEMBL421"
+      }
+    ]
+  },
+  "azathioprine": {
+    "queried_chembl_id": "CHEMBL1542",
+    "pref_name": "AZATHIOPRINE",
+    "parent": "CHEMBL1542",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Amidophosphoribosyltransferase inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2362992",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1542",
+        "parent_molecule_chembl_id": "CHEMBL1542"
+      },
+      {
+        "mechanism_of_action": "DNA inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL2311221",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL1542",
+        "parent_molecule_chembl_id": "CHEMBL1542"
+      }
+    ]
+  },
+  "cyclosporine": {
+    "queried_chembl_id": "CHEMBL160",
+    "pref_name": "CYCLOSPORINE",
+    "parent": "CHEMBL160",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "Cyclophilin A modulator",
+        "action_type": "MODULATOR",
+        "target_chembl_id": "CHEMBL1949",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL160",
+        "parent_molecule_chembl_id": "CHEMBL160"
+      }
+    ]
+  },
+  "tacrolimus": {
+    "queried_chembl_id": "CHEMBL3989887",
+    "pref_name": "TACROLIMUS",
+    "parent": "CHEMBL269732",
+    "mechanisms": [
+      {
+        "mechanism_of_action": "FK506-binding protein 1A inhibitor",
+        "action_type": "INHIBITOR",
+        "target_chembl_id": "CHEMBL1902",
+        "direct_interaction": 1,
+        "molecule_chembl_id": "CHEMBL3989887",
+        "parent_molecule_chembl_id": "CHEMBL269732"
+      }
+    ]
+  }
+}

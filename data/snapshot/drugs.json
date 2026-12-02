@@ -1,0 +1,2633 @@
+[
+  {
+    "id": "abatacept",
+    "name": "Abatacept",
+    "chembl_id": "CHEMBL1201823",
+    "drugbank_id": "DB01281",
+    "kegg_drug": "D03203",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Protein",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "ibd": 3.0,
+      "psa": 4.0,
+      "sjia": 4.0,
+      "psoriasis": 2.0,
+      "transplant": 2.0,
+      "sle": 2.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Arthritis, Psoriatic",
+      "Arthritis, Juvenile",
+      "Immune System Diseases"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "costimulation",
+        "claim": "costimulation",
+        "target_symbol": "CD86",
+        "target_chembl_id": "CHEMBL2364156",
+        "action": "T-lymphocyte activation antigen CD86 inhibitor",
+        "id": "abatacept:CD86:costimulation"
+      },
+      {
+        "cytokine": null,
+        "relation": "costimulation",
+        "claim": "costimulation",
+        "target_symbol": "CD80",
+        "target_chembl_id": "CHEMBL2364157",
+        "action": "T-lymphocyte activation antigen CD80 inhibitor",
+        "id": "abatacept:CD80:costimulation"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "infusion_reaction"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "adalimumab",
+    "name": "Adalimumab",
+    "chembl_id": "CHEMBL1201580",
+    "drugbank_id": "DB00051",
+    "kegg_drug": "D02597",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "psoriasis": 4.0,
+      "ra": 4.0,
+      "ibd": 4.0,
+      "psa": 4.0,
+      "sjia": 4.0,
+      "asthma": 2.0
+    },
+    "phase4_mesh": [
+      "Spondylitis, Ankylosing",
+      "Psoriasis",
+      "Arthritis, Rheumatoid",
+      "Colitis, Ulcerative",
+      "Crohn Disease",
+      "Arthritis, Psoriatic",
+      "Arthritis, Juvenile",
+      "Hidradenitis Suppurativa",
+      "Uveitis",
+      "Immune System Diseases",
+      "Arthritis"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "TNF",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "TNF",
+        "target_chembl_id": "CHEMBL1825",
+        "action": "TNF-alpha inhibitor",
+        "id": "adalimumab:TNF:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "tb_reactivation",
+      "demyelination_warning",
+      "heart_failure_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064",
+      "hsa04668",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "anakinra",
+    "name": "Anakinra",
+    "chembl_id": "CHEMBL1201570",
+    "drugbank_id": "DB00026",
+    "kegg_drug": "D02934",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Protein",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "sjia": 2.0,
+      "caps": 4.0,
+      "prior_mi": 3.0,
+      "asthma": 1.0,
+      "covid": 4.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Immune System Diseases",
+      "Cryopyrin-Associated Periodic Syndromes",
+      "COVID-19"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL1B",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL1R1",
+        "target_chembl_id": "CHEMBL1959",
+        "action": "Interleukin-1 receptor antagonist",
+        "id": "anakinra:IL1B:direct_receptor"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "anifrolumab",
+    "name": "Anifrolumab",
+    "chembl_id": "CHEMBL2364653",
+    "drugbank_id": "DB11976",
+    "kegg_drug": "D11082",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "ra": 2.0,
+      "sle": 4.0
+    },
+    "phase4_mesh": [
+      "Lupus Erythematosus, Systemic"
+    ],
+    "literature": [
+      {
+        "pmid": "31851795",
+        "context": "sle",
+        "title": "Trial of Anifrolumab in Active Systemic Lupus Erythematosus."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IFNA",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IFNAR1",
+        "target_chembl_id": "CHEMBL1887",
+        "action": "Interferon-alpha/beta receptor alpha chain antagonist",
+        "id": "anifrolumab:IFNA:direct_receptor"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "aspirin",
+    "name": "Aspirin",
+    "chembl_id": "CHEMBL25",
+    "drugbank_id": "DB00945",
+    "kegg_drug": "D00109",
+    "pubchem_cid": "2244",
+    "stitch_cid": "2244",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "stitch"
+    ],
+    "indications": {
+      "prior_mi": 4.0,
+      "ibd": 3.0
+    },
+    "phase4_mesh": [
+      "Fever",
+      "Stroke",
+      "Pain",
+      "Thrombosis",
+      "Myocardial Infarction",
+      "Common Cold",
+      "Headache"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "cox",
+        "claim": "cox_inhibit",
+        "target_symbol": "PTGS",
+        "target_chembl_id": "CHEMBL2094253",
+        "action": "Cyclooxygenase inhibitor",
+        "id": "aspirin:PTGS:cox"
+      }
+    ],
+    "safety_flags": [
+      "gi_bleed",
+      "renal_risk",
+      "cv_risk"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "azathioprine",
+    "name": "Azathioprine",
+    "chembl_id": "CHEMBL1542",
+    "drugbank_id": "DB00993",
+    "kegg_drug": "D00238",
+    "pubchem_cid": "2265",
+    "stitch_cid": "2265",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "ibd": 3.0,
+      "sle": 3.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Immune System Diseases",
+      "Delayed Graft Function"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "antimetabolite",
+        "claim": "other",
+        "target_symbol": "PPAT",
+        "target_chembl_id": "CHEMBL2362992",
+        "action": "Amidophosphoribosyltransferase inhibitor",
+        "id": "azathioprine:PPAT:antimetabolite"
+      },
+      {
+        "cytokine": null,
+        "relation": "antimetabolite",
+        "claim": "other",
+        "target_symbol": "DNA",
+        "target_chembl_id": "CHEMBL2311221",
+        "action": "DNA inhibitor",
+        "id": "azathioprine:DNA:antimetabolite"
+      }
+    ],
+    "safety_flags": [
+      "hepatotoxicity",
+      "cytopenia",
+      "teratogenicity_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "baricitinib",
+    "name": "Baricitinib",
+    "chembl_id": "CHEMBL2105759",
+    "drugbank_id": "DB11817",
+    "kegg_drug": "D10308",
+    "pubchem_cid": "44205240",
+    "stitch_cid": "44205240",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "stitch",
+      "pmid"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "psoriasis": 2.0,
+      "ad": 3.0,
+      "sjia": 3.0,
+      "transplant": 1.0,
+      "sle": 3.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid"
+    ],
+    "literature": [
+      {
+        "pmid": "28199814",
+        "context": "ra",
+        "title": "Baricitinib versus Placebo or Adalimumab in Rheumatoid Arthritis."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK1",
+        "target_chembl_id": "CHEMBL2835",
+        "action": "Tyrosine-protein kinase JAK1 inhibitor",
+        "id": "baricitinib:JAK1:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK2",
+        "target_chembl_id": "CHEMBL2971",
+        "action": "Tyrosine-protein kinase JAK2 inhibitor",
+        "id": "baricitinib:JAK2:jak"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "zoster",
+      "mace_warning",
+      "malignancy_warning",
+      "thrombosis_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "basiliximab",
+    "name": "Basiliximab",
+    "chembl_id": "CHEMBL1201439",
+    "drugbank_id": "DB00074",
+    "kegg_drug": "D03058",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ibd": 2.0,
+      "transplant": 4.0
+    },
+    "phase4_mesh": [
+      "Immune System Diseases",
+      "Kidney Transplantation",
+      "Delayed Graft Function"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL2",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL2RA",
+        "target_chembl_id": "CHEMBL2364167",
+        "action": "Interleukin-2 receptor inhibitor",
+        "id": "basiliximab:IL2:direct_receptor"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "benralizumab",
+    "name": "Benralizumab",
+    "chembl_id": "CHEMBL1742991",
+    "drugbank_id": "DB12023",
+    "kegg_drug": "D09874",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "ad": 2.0,
+      "asthma": 4.0
+    },
+    "phase4_mesh": [
+      "Lung Diseases, Obstructive",
+      "Asthma"
+    ],
+    "literature": [
+      {
+        "pmid": "27609406",
+        "context": "asthma",
+        "title": "Benralizumab, an anti-interleukin-5 receptor α monoclonal antibody, as add-on treatment for patients with severe, uncontrolled, eosinophilic asthma (CALIMA): a randomised, double-blind, placebo-controlled phase 3 trial."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL5",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL5RA",
+        "target_chembl_id": "CHEMBL3580483",
+        "action": "Interleukin-5 receptor subunit alpha inhibitor",
+        "id": "benralizumab:IL5:direct_receptor"
+      }
+    ],
+    "safety_flags": [
+      "helminth_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04658",
+      "hsa05310"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "brodalumab",
+    "name": "Brodalumab",
+    "chembl_id": "CHEMBL1742996",
+    "drugbank_id": "DB11776",
+    "kegg_drug": "D10061",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "psoriasis": 4.0,
+      "ra": 2.0,
+      "psa": 3.0,
+      "ibd": 2.0,
+      "asthma": 2.0
+    },
+    "phase4_mesh": [
+      "Immune System Diseases",
+      "Psoriasis"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL17A",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL17RA",
+        "target_chembl_id": "CHEMBL3580485",
+        "action": "Interleukin-17 receptor A antagonist",
+        "id": "brodalumab:IL17A:direct_receptor"
+      }
+    ],
+    "safety_flags": [
+      "candida",
+      "ibd_exacerbation_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04657",
+      "hsa04659"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "canakinumab",
+    "name": "Canakinumab",
+    "chembl_id": "CHEMBL1201834",
+    "drugbank_id": "DB06168",
+    "kegg_drug": "D09315",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "sjia": 4.0,
+      "prior_mi": 3.0,
+      "ra": 2.0,
+      "caps": 4.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Juvenile",
+      "Immune System Diseases",
+      "Cryopyrin-Associated Periodic Syndromes",
+      "Mevalonate Kinase Deficiency",
+      "Familial Mediterranean Fever",
+      "Arthritis, Gouty"
+    ],
+    "literature": [
+      {
+        "pmid": "28845751",
+        "context": "prior_mi",
+        "title": "Antiinflammatory Therapy with Canakinumab for Atherosclerotic Disease."
+      },
+      {
+        "pmid": "19494217",
+        "context": "caps",
+        "title": "Use of canakinumab in the cryopyrin-associated periodic syndrome."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL1B",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL1B",
+        "target_chembl_id": "CHEMBL1909490",
+        "action": "Interleukin-1 beta inhibitor",
+        "id": "canakinumab:IL1B:direct_ligand"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "celecoxib",
+    "name": "Celecoxib",
+    "chembl_id": "CHEMBL118",
+    "drugbank_id": "DB00482",
+    "kegg_drug": null,
+    "pubchem_cid": "2662",
+    "stitch_cid": "2662",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "sjia": 4.0,
+      "ra": 4.0
+    },
+    "phase4_mesh": [
+      "Spondylitis, Ankylosing",
+      "Arthritis, Juvenile",
+      "Pain",
+      "Arthritis, Rheumatoid",
+      "Adenomatous Polyposis Coli",
+      "Neoplasms",
+      "Rheumatic Diseases",
+      "Acute Pain",
+      "Dysmenorrhea",
+      "Peptic Ulcer",
+      "Hemorrhage",
+      "Stroke",
+      "Spondylitis",
+      "Osteoarthritis",
+      "Migraine Disorders"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "cox",
+        "claim": "cox_inhibit",
+        "target_symbol": "PTGS",
+        "target_chembl_id": "CHEMBL230",
+        "action": "Cyclooxygenase-2 inhibitor",
+        "id": "celecoxib:PTGS:cox"
+      }
+    ],
+    "safety_flags": [
+      "gi_bleed",
+      "renal_risk",
+      "cv_risk"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "certolizumab",
+    "name": "Certolizumab Pegol",
+    "chembl_id": "CHEMBL1201831",
+    "drugbank_id": "DB08904",
+    "kegg_drug": "D03441",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "psa": 4.0,
+      "ibd": 4.0,
+      "sjia": 3.0,
+      "psoriasis": 3.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Arthritis, Psoriatic",
+      "Spondylitis, Ankylosing",
+      "Crohn Disease",
+      "Immune System Diseases",
+      "Inflammation"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "TNF",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "TNF",
+        "target_chembl_id": "CHEMBL1825",
+        "action": "TNF-alpha inhibitor",
+        "id": "certolizumab:TNF:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "tb_reactivation",
+      "demyelination_warning",
+      "heart_failure_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064",
+      "hsa04668",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "cyclosporine",
+    "name": "Cyclosporine",
+    "chembl_id": "CHEMBL160",
+    "drugbank_id": "DB00091",
+    "kegg_drug": null,
+    "pubchem_cid": "5284373",
+    "stitch_cid": "5284373",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ad": 3.0,
+      "psoriasis": 4.0,
+      "transplant": 3.0,
+      "prior_mi": 3.0,
+      "ra": 4.0,
+      "hlh": 3.0
+    },
+    "phase4_mesh": [
+      "Psoriasis",
+      "Immune System Diseases",
+      "Arthritis, Rheumatoid",
+      "Inflammation",
+      "Eye Diseases"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "calcineurin",
+        "claim": "other",
+        "target_symbol": "PPIA",
+        "target_chembl_id": "CHEMBL1949",
+        "action": "Cyclophilin A modulator",
+        "id": "cyclosporine:PPIA:calcineurin"
+      }
+    ],
+    "safety_flags": [
+      "nephrotoxicity",
+      "infection",
+      "hypertension"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "dexamethasone",
+    "name": "Dexamethasone",
+    "chembl_id": "CHEMBL384467",
+    "drugbank_id": "DB01234",
+    "kegg_drug": null,
+    "pubchem_cid": "5743",
+    "stitch_cid": "5743",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch",
+      "pmid"
+    ],
+    "indications": {
+      "ibd": 4.0,
+      "psoriasis": 4.0,
+      "sjia": 4.0,
+      "ad": 4.0,
+      "ra": 4.0,
+      "psa": 4.0
+    },
+    "phase4_mesh": [
+      "Eye Diseases",
+      "Neoplasms",
+      "Acne Vulgaris",
+      "Crohn Disease",
+      "Diabetic Retinopathy",
+      "Nasal Obstruction",
+      "Psoriasis",
+      "Colitis, Ulcerative",
+      "Arthritis, Gouty",
+      "Stevens-Johnson Syndrome",
+      "Dermatitis, Contact",
+      "Tuberculosis, Meningeal",
+      "Erythema Multiforme",
+      "Arthritis, Juvenile",
+      "Mycosis Fungoides",
+      "Peptic Ulcer"
+    ],
+    "literature": [
+      {
+        "pmid": "32678530",
+        "context": "covid",
+        "title": "Dexamethasone in Hospitalized Patients with Covid-19."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "nuclear_receptor",
+        "claim": "glucocorticoid",
+        "target_symbol": "NR3C1",
+        "target_chembl_id": "CHEMBL2034",
+        "action": "Glucocorticoid receptor agonist",
+        "id": "dexamethasone:NR3C1:nuclear_receptor"
+      }
+    ],
+    "safety_flags": [
+      "hyperglycemia",
+      "infection",
+      "adrenal_suppression",
+      "osteoporosis"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "dupilumab",
+    "name": "Dupilumab",
+    "chembl_id": "CHEMBL2108675",
+    "drugbank_id": "DB12159",
+    "kegg_drug": "D10354",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "ad": 4.0,
+      "asthma": 4.0,
+      "ibd": 2.0
+    },
+    "phase4_mesh": [
+      "Dermatitis, Atopic",
+      "Nasal Polyps",
+      "Eczema",
+      "Sinusitis",
+      "Asthma",
+      "Esophageal Diseases",
+      "Prurigo"
+    ],
+    "literature": [
+      {
+        "pmid": "27690741",
+        "context": "ad",
+        "title": "Two Phase 3 Trials of Dupilumab versus Placebo in Atopic Dermatitis."
+      },
+      {
+        "pmid": "29782217",
+        "context": "asthma",
+        "title": "Dupilumab Efficacy and Safety in Moderate-to-Severe Uncontrolled Asthma."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL4",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL4R",
+        "target_chembl_id": "CHEMBL3580490",
+        "action": "Interleukin-4 receptor subunit alpha antagonist",
+        "id": "dupilumab:IL4:direct_receptor"
+      },
+      {
+        "cytokine": "IL13",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL4R",
+        "target_chembl_id": "CHEMBL3580490",
+        "action": "Interleukin-4 receptor subunit alpha antagonist",
+        "model_extension": "IL4R blockade also covers IL13",
+        "id": "dupilumab:IL13:direct_receptor"
+      }
+    ],
+    "safety_flags": [
+      "conjunctivitis",
+      "helminth_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04658",
+      "hsa05310"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "emapalumab",
+    "name": "Emapalumab",
+    "chembl_id": "CHEMBL3989977",
+    "drugbank_id": "DB14724",
+    "kegg_drug": "D11120",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "hlh": 4.0,
+      "transplant": 2.0,
+      "sle": 3.0
+    },
+    "phase4_mesh": [
+      "Lymphohistiocytosis, Hemophagocytic"
+    ],
+    "literature": [
+      {
+        "pmid": "32374962",
+        "context": "hlh",
+        "title": "Emapalumab in Children with Primary Hemophagocytic Lymphohistiocytosis."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IFNG",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IFNG",
+        "target_chembl_id": "CHEMBL3286073",
+        "action": "Interferon gamma inhibitor",
+        "id": "emapalumab:IFNG:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "etanercept",
+    "name": "Etanercept",
+    "chembl_id": "CHEMBL1201572",
+    "drugbank_id": "DB00005",
+    "kegg_drug": "D00742",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Protein",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "sjia": 4.0,
+      "psoriasis": 4.0,
+      "ra": 4.0,
+      "psa": 4.0,
+      "transplant": 2.0,
+      "asthma": 2.0
+    },
+    "phase4_mesh": [
+      "Spondylitis, Ankylosing",
+      "Arthritis, Juvenile",
+      "Psoriasis",
+      "Arthritis, Rheumatoid",
+      "Arthritis, Psoriatic",
+      "Immune System Diseases",
+      "Spondylitis",
+      "Spondylarthropathies"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "TNF",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "TNF",
+        "target_chembl_id": "CHEMBL1825",
+        "action": "TNF-alpha inhibitor",
+        "id": "etanercept:TNF:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "tb_reactivation",
+      "demyelination_warning",
+      "heart_failure_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064",
+      "hsa04668",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "filgotinib",
+    "name": "Filgotinib",
+    "chembl_id": "CHEMBL3301607",
+    "drugbank_id": "DB14845",
+    "kegg_drug": null,
+    "pubchem_cid": "49831257",
+    "stitch_cid": "49831257",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 3.0,
+      "ibd": 3.0,
+      "psa": 3.0,
+      "sle": 2.0,
+      "sjia": 1.0
+    },
+    "phase4_mesh": [],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK1",
+        "target_chembl_id": "CHEMBL2835",
+        "action": "Tyrosine-protein kinase JAK1 inhibitor",
+        "id": "filgotinib:JAK1:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK2",
+        "target_chembl_id": "CHEMBL2971",
+        "action": "Tyrosine-protein kinase JAK2 inhibitor",
+        "id": "filgotinib:JAK2:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "TYK2",
+        "target_chembl_id": "CHEMBL3553",
+        "action": "Tyrosine-protein kinase TYK2 inhibitor",
+        "id": "filgotinib:TYK2:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK3",
+        "target_chembl_id": "CHEMBL2148",
+        "action": "Tyrosine-protein kinase JAK3 inhibitor",
+        "id": "filgotinib:JAK3:jak"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "zoster",
+      "mace_warning",
+      "malignancy_warning",
+      "thrombosis_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "golimumab",
+    "name": "Golimumab",
+    "chembl_id": "CHEMBL1201833",
+    "drugbank_id": "DB06674",
+    "kegg_drug": "D04358",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "ibd": 4.0,
+      "psa": 4.0,
+      "sjia": 3.0,
+      "asthma": 2.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Colitis, Ulcerative",
+      "Spondylitis, Ankylosing",
+      "Arthritis, Psoriatic",
+      "Immune System Diseases",
+      "Spondylitis"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "TNF",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "TNF",
+        "target_chembl_id": "CHEMBL1825",
+        "action": "TNF-alpha inhibitor",
+        "id": "golimumab:TNF:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "tb_reactivation",
+      "demyelination_warning",
+      "heart_failure_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064",
+      "hsa04668",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "guselkumab",
+    "name": "Guselkumab",
+    "chembl_id": "CHEMBL2364648",
+    "drugbank_id": "DB11834",
+    "kegg_drug": "D10438",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "psoriasis": 4.0,
+      "ra": 2.0,
+      "psa": 4.0,
+      "ibd": 3.0,
+      "sjia": 3.0
+    },
+    "phase4_mesh": [
+      "Psoriasis",
+      "Immune System Diseases",
+      "Arthritis, Psoriatic"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL23",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL23A",
+        "target_chembl_id": "CHEMBL2364154",
+        "action": "Interleukin-23 inhibitor",
+        "id": "guselkumab:IL23:direct_ligand"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04657",
+      "hsa04659"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "hydroxychloroquine",
+    "name": "Hydroxychloroquine",
+    "chembl_id": "CHEMBL1535",
+    "drugbank_id": "DB01611",
+    "kegg_drug": null,
+    "pubchem_cid": "3652",
+    "stitch_cid": "3652",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ibd": 2.0,
+      "ra": 3.0,
+      "transplant": 3.0,
+      "sle": 3.0
+    },
+    "phase4_mesh": [
+      "Malaria"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "other",
+        "claim": "other",
+        "target_symbol": "heme",
+        "target_chembl_id": "CHEMBL613897",
+        "action": "Ferriprotoporphyrin IX inhibitor",
+        "id": "hydroxychloroquine:heme:other"
+      },
+      {
+        "cytokine": null,
+        "relation": "tlr",
+        "claim": "other",
+        "target_symbol": "TLR7",
+        "target_chembl_id": "CHEMBL5936",
+        "action": "Toll-like receptor 7 antagonist",
+        "id": "hydroxychloroquine:TLR7:tlr"
+      },
+      {
+        "cytokine": null,
+        "relation": "tlr",
+        "claim": "other",
+        "target_symbol": "TLR9",
+        "target_chembl_id": "CHEMBL5804",
+        "action": "Toll-like receptor 9 antagonist",
+        "id": "hydroxychloroquine:TLR9:tlr"
+      }
+    ],
+    "safety_flags": [
+      "retinal_toxicity",
+      "cardiomyopathy_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "ibuprofen",
+    "name": "Ibuprofen",
+    "chembl_id": "CHEMBL521",
+    "drugbank_id": "DB01050",
+    "kegg_drug": null,
+    "pubchem_cid": "3672",
+    "stitch_cid": "3672",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "sjia": 4.0,
+      "ra": 4.0
+    },
+    "phase4_mesh": [
+      "Fever",
+      "Myalgia",
+      "Pain",
+      "Arthralgia",
+      "Vaginitis",
+      "Common Cold",
+      "Rheumatic Diseases",
+      "Cardiovascular Diseases",
+      "Headache",
+      "Arthritis, Juvenile",
+      "Arthritis, Rheumatoid",
+      "Acute Pain",
+      "Ductus Arteriosus, Patent",
+      "Back Pain",
+      "Dysmenorrhea",
+      "Influenza, Human"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "cox",
+        "claim": "cox_inhibit",
+        "target_symbol": "PTGS",
+        "target_chembl_id": "CHEMBL2094253",
+        "action": "Cyclooxygenase inhibitor",
+        "id": "ibuprofen:PTGS:cox"
+      }
+    ],
+    "safety_flags": [
+      "gi_bleed",
+      "renal_risk",
+      "cv_risk"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "infliximab",
+    "name": "Infliximab",
+    "chembl_id": "CHEMBL1201581",
+    "drugbank_id": "DB00065",
+    "kegg_drug": "D02598",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ibd": 4.0,
+      "psoriasis": 4.0,
+      "ra": 4.0,
+      "psa": 4.0,
+      "transplant": 3.0,
+      "sjia": 3.0
+    },
+    "phase4_mesh": [
+      "Spondylitis, Ankylosing",
+      "Crohn Disease",
+      "Psoriasis",
+      "Arthritis, Rheumatoid",
+      "Colitis, Ulcerative",
+      "Arthritis, Psoriatic",
+      "Immune System Diseases"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "TNF",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "TNF",
+        "target_chembl_id": "CHEMBL1825",
+        "action": "TNF-alpha inhibitor",
+        "id": "infliximab:TNF:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "tb_reactivation",
+      "demyelination_warning",
+      "heart_failure_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064",
+      "hsa04668",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "ixekizumab",
+    "name": "Ixekizumab",
+    "chembl_id": "CHEMBL1743034",
+    "drugbank_id": "DB11569",
+    "kegg_drug": "D10071",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "psoriasis": 4.0,
+      "ra": 2.0,
+      "psa": 4.0
+    },
+    "phase4_mesh": [
+      "Psoriasis",
+      "Arthritis, Psoriatic",
+      "Immune System Diseases"
+    ],
+    "literature": [
+      {
+        "pmid": "27299809",
+        "context": "psoriasis",
+        "title": "Phase 3 Trials of Ixekizumab in Moderate-to-Severe Plaque Psoriasis."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL17A",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL17A",
+        "target_chembl_id": "CHEMBL3390822",
+        "action": "Interleukin 17A inhibitor",
+        "id": "ixekizumab:IL17A:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "candida",
+      "ibd_exacerbation_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04657",
+      "hsa04659"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "leflunomide",
+    "name": "Leflunomide",
+    "chembl_id": "CHEMBL960",
+    "drugbank_id": "DB01097",
+    "kegg_drug": null,
+    "pubchem_cid": "3899",
+    "stitch_cid": "3899",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "psa": 4.0,
+      "sle": 2.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Arthritis, Psoriatic"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "antimetabolite",
+        "claim": "other",
+        "target_symbol": "DHODH",
+        "target_chembl_id": "CHEMBL1966",
+        "action": "Dihydroorotate dehydrogenase inhibitor",
+        "id": "leflunomide:DHODH:antimetabolite"
+      }
+    ],
+    "safety_flags": [
+      "hepatotoxicity",
+      "cytopenia",
+      "teratogenicity_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "mepolizumab",
+    "name": "Mepolizumab",
+    "chembl_id": "CHEMBL2108429",
+    "drugbank_id": "DB06612",
+    "kegg_drug": "D04923",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "asthma": 4.0
+    },
+    "phase4_mesh": [
+      "Lung Diseases, Obstructive",
+      "Hypereosinophilic Syndrome",
+      "Systemic Vasculitis",
+      "Chronic Disease",
+      "Asthma"
+    ],
+    "literature": [
+      {
+        "pmid": "25199059",
+        "context": "asthma",
+        "title": "Mepolizumab treatment in patients with severe eosinophilic asthma."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL5",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL5",
+        "target_chembl_id": "CHEMBL1169600",
+        "action": "Interleukin-5 inhibitor",
+        "id": "mepolizumab:IL5:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "helminth_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04658",
+      "hsa05310"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "methotrexate",
+    "name": "Methotrexate",
+    "chembl_id": "CHEMBL34259",
+    "drugbank_id": "DB00563",
+    "kegg_drug": null,
+    "pubchem_cid": "126941",
+    "stitch_cid": "126941",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ibd": 3.0,
+      "ra": 4.0,
+      "psoriasis": 4.0,
+      "psa": 4.0,
+      "prior_mi": 2.0,
+      "sjia": 4.0,
+      "ad": 3.0,
+      "mf": 2.0,
+      "transplant": 3.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Psoriasis",
+      "Arthritis, Psoriatic",
+      "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+      "Arthritis, Juvenile",
+      "Immune System Diseases",
+      "Neoplasms",
+      "Mycosis Fungoides",
+      "Breast Neoplasms",
+      "Lymphoma, Non-Hodgkin"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "antimetabolite",
+        "claim": "other",
+        "target_symbol": "DHFR",
+        "target_chembl_id": "CHEMBL202",
+        "action": "Dihydrofolate reductase inhibitor",
+        "id": "methotrexate:DHFR:antimetabolite"
+      }
+    ],
+    "safety_flags": [
+      "hepatotoxicity",
+      "cytopenia",
+      "teratogenicity_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "naproxen",
+    "name": "Naproxen",
+    "chembl_id": "CHEMBL154",
+    "drugbank_id": "DB00788",
+    "kegg_drug": null,
+    "pubchem_cid": "156391",
+    "stitch_cid": "156391",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "sjia": 4.0
+    },
+    "phase4_mesh": [
+      "Pain",
+      "Arthralgia",
+      "Arthritis, Rheumatoid",
+      "Vaginitis",
+      "Spondylitis, Ankylosing",
+      "Myalgia",
+      "Arthritis, Juvenile",
+      "Rheumatic Diseases",
+      "Gout",
+      "Headache",
+      "Arthritis, Gouty",
+      "Acute Pain",
+      "Stomach Ulcer",
+      "Back Pain",
+      "Dysmenorrhea",
+      "Toothache"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "cox",
+        "claim": "cox_inhibit",
+        "target_symbol": "PTGS",
+        "target_chembl_id": "CHEMBL2094253",
+        "action": "Cyclooxygenase inhibitor",
+        "id": "naproxen:PTGS:cox"
+      }
+    ],
+    "safety_flags": [
+      "gi_bleed",
+      "renal_risk",
+      "cv_risk"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "natalizumab",
+    "name": "Natalizumab",
+    "chembl_id": "CHEMBL1201607",
+    "drugbank_id": "DB00108",
+    "kegg_drug": "D06886",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ibd": 4.0,
+      "ra": 2.0,
+      "transplant": 2.0
+    },
+    "phase4_mesh": [
+      "Multiple Sclerosis, Relapsing-Remitting",
+      "Crohn Disease",
+      "Inflammation",
+      "Multiple Sclerosis"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "trafficking",
+        "claim": "trafficking",
+        "target_symbol": "ITGA4_ITGB7",
+        "target_chembl_id": "CHEMBL2095184",
+        "action": "Integrin alpha-4/beta-7 inhibitor",
+        "id": "natalizumab:ITGA4_ITGB7:trafficking"
+      },
+      {
+        "cytokine": null,
+        "relation": "trafficking",
+        "claim": "trafficking",
+        "target_symbol": "ITGA4_ITGB1",
+        "target_chembl_id": "CHEMBL1907599",
+        "action": "Integrin alpha-4/beta-1 inhibitor",
+        "id": "natalizumab:ITGA4_ITGB1:trafficking"
+      }
+    ],
+    "safety_flags": [
+      "pml_warning",
+      "infection"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "prednisolone",
+    "name": "Prednisolone",
+    "chembl_id": "CHEMBL131",
+    "drugbank_id": "DB00860",
+    "kegg_drug": null,
+    "pubchem_cid": "5755",
+    "stitch_cid": "5755",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "ibd": 4.0,
+      "ad": 4.0,
+      "sjia": 4.0,
+      "psoriasis": 4.0,
+      "psa": 4.0
+    },
+    "phase4_mesh": [
+      "Eye Diseases",
+      "Nasal Obstruction",
+      "Nephrotic Syndrome",
+      "Arthritis, Rheumatoid",
+      "Colitis, Ulcerative",
+      "Dermatitis, Atopic",
+      "Dermatitis, Contact",
+      "Herpes Zoster Ophthalmicus",
+      "Bursitis",
+      "Iritis",
+      "Crohn Disease",
+      "Dermatomyositis",
+      "Lymphoma",
+      "Arthritis, Juvenile",
+      "Dermatitis Herpetiformis",
+      "Anemia, Aplastic"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "nuclear_receptor",
+        "claim": "glucocorticoid",
+        "target_symbol": "NR3C1",
+        "target_chembl_id": "CHEMBL2034",
+        "action": "Glucocorticoid receptor agonist",
+        "id": "prednisolone:NR3C1:nuclear_receptor"
+      }
+    ],
+    "safety_flags": [
+      "hyperglycemia",
+      "infection",
+      "adrenal_suppression",
+      "osteoporosis"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "prednisone",
+    "name": "Prednisone",
+    "chembl_id": "CHEMBL635",
+    "drugbank_id": "DB00635",
+    "kegg_drug": null,
+    "pubchem_cid": "5865",
+    "stitch_cid": "5865",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "ibd": 4.0,
+      "ad": 4.0,
+      "psoriasis": 4.0,
+      "sjia": 4.0,
+      "psa": 4.0,
+      "mf": 2.0,
+      "transplant": 3.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Pneumonia",
+      "Rhinitis, Allergic, Seasonal",
+      "Crohn Disease",
+      "Colitis, Ulcerative",
+      "Polymyositis",
+      "Arthritis, Gouty",
+      "Anemia, Hemolytic",
+      "Dermatitis, Atopic",
+      "Spondylitis, Ankylosing",
+      "Dermatitis, Contact",
+      "Tenosynovitis",
+      "Psoriasis",
+      "Tuberculosis, Meningeal",
+      "Bursitis",
+      "Dermatomyositis"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "nuclear_receptor",
+        "claim": "glucocorticoid",
+        "target_symbol": "NR3C1",
+        "target_chembl_id": "CHEMBL2034",
+        "action": "Glucocorticoid receptor agonist",
+        "id": "prednisone:NR3C1:nuclear_receptor"
+      }
+    ],
+    "safety_flags": [
+      "hyperglycemia",
+      "infection",
+      "adrenal_suppression",
+      "osteoporosis"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04064"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "risankizumab",
+    "name": "Risankizumab",
+    "chembl_id": "CHEMBL3990029",
+    "drugbank_id": "DB14762",
+    "kegg_drug": "D11052",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ibd": 3.0,
+      "psoriasis": 4.0,
+      "psa": 4.0,
+      "asthma": 2.0,
+      "sjia": 3.0
+    },
+    "phase4_mesh": [
+      "Psoriasis",
+      "Immune System Diseases",
+      "Arthritis, Psoriatic"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL23",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL23A",
+        "target_chembl_id": "CHEMBL2364154",
+        "action": "Interleukin-23 inhibitor",
+        "id": "risankizumab:IL23:direct_ligand"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04657",
+      "hsa04659"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "rituximab",
+    "name": "Rituximab",
+    "chembl_id": "CHEMBL1201576",
+    "drugbank_id": "DB00073",
+    "kegg_drug": "D02994",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "transplant": 3.0,
+      "ra": 4.0,
+      "ibd": 2.0,
+      "psa": 1.0
+    },
+    "phase4_mesh": [
+      "Lymphoma, Non-Hodgkin",
+      "Arthritis, Rheumatoid",
+      "Granulomatosis with Polyangiitis",
+      "Leukemia, Lymphocytic, Chronic, B-Cell",
+      "Precursor Cell Lymphoblastic Leukemia-Lymphoma",
+      "Neoplasms",
+      "Microscopic Polyangiitis",
+      "Pemphigus"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "bcell",
+        "claim": "bcell",
+        "target_symbol": "MS4A1",
+        "target_chembl_id": "CHEMBL2058",
+        "action": "B-lymphocyte antigen CD20 binding agent",
+        "id": "rituximab:MS4A1:bcell"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "infusion_reaction"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "ruxolitinib",
+    "name": "Ruxolitinib",
+    "chembl_id": "CHEMBL1789941",
+    "drugbank_id": "DB08877",
+    "kegg_drug": null,
+    "pubchem_cid": "25126798",
+    "stitch_cid": "25126798",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch",
+      "pmid"
+    ],
+    "indications": {
+      "mf": 3.0,
+      "psoriasis": 2.0,
+      "ra": 2.0,
+      "transplant": 3.0,
+      "ad": 3.0,
+      "hlh": 3.0
+    },
+    "phase4_mesh": [
+      "Neoplasms",
+      "Eczema"
+    ],
+    "literature": [
+      {
+        "pmid": "22375971",
+        "context": "mf",
+        "title": "A double-blind, placebo-controlled trial of ruxolitinib for myelofibrosis."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK1",
+        "target_chembl_id": "CHEMBL2835",
+        "action": "Tyrosine-protein kinase JAK1 inhibitor",
+        "id": "ruxolitinib:JAK1:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK2",
+        "target_chembl_id": "CHEMBL2971",
+        "action": "Tyrosine-protein kinase JAK2 inhibitor",
+        "id": "ruxolitinib:JAK2:jak"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "zoster",
+      "mace_warning",
+      "malignancy_warning",
+      "thrombosis_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "sarilumab",
+    "name": "Sarilumab",
+    "chembl_id": "CHEMBL2108730",
+    "drugbank_id": null,
+    "kegg_drug": "D10161",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "kegg"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "sjia": 2.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Immune System Diseases"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL6",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL6R",
+        "target_chembl_id": "CHEMBL2364155",
+        "action": "Interleukin-6 receptor alpha subunit antagonist",
+        "id": "sarilumab:IL6:direct_receptor"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "gi_perforation",
+      "lipid_increase",
+      "hepatic_enzymes"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "secukinumab",
+    "name": "Secukinumab",
+    "chembl_id": "CHEMBL1743068",
+    "drugbank_id": "DB09029",
+    "kegg_drug": "D09967",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "psoriasis": 4.0,
+      "psa": 4.0,
+      "ra": 3.0,
+      "ibd": 2.0,
+      "ad": 2.0,
+      "asthma": 2.0
+    },
+    "phase4_mesh": [
+      "Spondylitis, Ankylosing",
+      "Psoriasis",
+      "Arthritis, Psoriatic",
+      "Immune System Diseases",
+      "Spondylarthropathies"
+    ],
+    "literature": [
+      {
+        "pmid": "25007392",
+        "context": "psoriasis",
+        "title": "Secukinumab in plaque psoriasis--results of two phase 3 trials."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL17A",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL17A",
+        "target_chembl_id": "CHEMBL3390822",
+        "action": "Interleukin 17A inhibitor",
+        "id": "secukinumab:IL17A:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "candida",
+      "ibd_exacerbation_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04657",
+      "hsa04659"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "siltuximab",
+    "name": "Siltuximab",
+    "chembl_id": "CHEMBL1743070",
+    "drugbank_id": "DB09036",
+    "kegg_drug": "D09669",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "castleman": 4.0
+    },
+    "phase4_mesh": [
+      "Immune System Diseases",
+      "Castleman Disease"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL6",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL6",
+        "target_chembl_id": "CHEMBL1795129",
+        "action": "Interleukin-6 antagonist",
+        "id": "siltuximab:IL6:direct_ligand"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "lipid_increase"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "sulfasalazine",
+    "name": "Sulfasalazine",
+    "chembl_id": "CHEMBL421",
+    "drugbank_id": "DB00795",
+    "kegg_drug": null,
+    "pubchem_cid": "5339",
+    "stitch_cid": "5339",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ra": 4.0,
+      "sjia": 4.0,
+      "psa": 3.0,
+      "ibd": 4.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Rheumatoid",
+      "Arthritis, Juvenile",
+      "Colitis, Ulcerative"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "lox",
+        "claim": "cox_inhibit",
+        "target_symbol": "ALOX5",
+        "target_chembl_id": "CHEMBL215",
+        "action": "Arachidonate 5-lipoxygenase inhibitor",
+        "id": "sulfasalazine:ALOX5:lox"
+      },
+      {
+        "cytokine": null,
+        "relation": "cox",
+        "claim": "cox_inhibit",
+        "target_symbol": "PTGS",
+        "target_chembl_id": "CHEMBL2094253",
+        "action": "Cyclooxygenase inhibitor",
+        "id": "sulfasalazine:PTGS:cox"
+      }
+    ],
+    "safety_flags": [
+      "gi_bleed",
+      "renal_risk",
+      "cv_risk"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "tacrolimus",
+    "name": "Tacrolimus",
+    "chembl_id": "CHEMBL3989887",
+    "drugbank_id": "DB00864",
+    "kegg_drug": null,
+    "pubchem_cid": "445643",
+    "stitch_cid": "445643",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ad": 4.0,
+      "transplant": 4.0
+    },
+    "phase4_mesh": [
+      "Eczema",
+      "Immune System Diseases",
+      "Dermatitis, Atopic",
+      "Kidney Transplantation",
+      "Liver Transplantation",
+      "Delayed Graft Function"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "calcineurin",
+        "claim": "other",
+        "target_symbol": "FKBP1A",
+        "target_chembl_id": "CHEMBL1902",
+        "action": "FK506-binding protein 1A inhibitor",
+        "id": "tacrolimus:FKBP1A:calcineurin"
+      }
+    ],
+    "safety_flags": [
+      "nephrotoxicity",
+      "infection",
+      "hypertension"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "tezepelumab",
+    "name": "Tezepelumab",
+    "chembl_id": "CHEMBL3707229",
+    "drugbank_id": "DB15090",
+    "kegg_drug": "D11771",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "ad": 2.0,
+      "asthma": 4.0
+    },
+    "phase4_mesh": [
+      "Lung Diseases, Obstructive",
+      "Asthma"
+    ],
+    "literature": [
+      {
+        "pmid": "33979488",
+        "context": "asthma",
+        "title": "Tezepelumab in Adults and Adolescents with Severe, Uncontrolled Asthma."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "TSLP",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "TSLP",
+        "target_chembl_id": "CHEMBL3712931",
+        "action": "Thymic stromal lymphopoietin inhibitor",
+        "id": "tezepelumab:TSLP:direct_ligand"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04658",
+      "hsa05310"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "tocilizumab",
+    "name": "Tocilizumab",
+    "chembl_id": "CHEMBL1237022",
+    "drugbank_id": "DB06273",
+    "kegg_drug": "D02596",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "sjia": 4.0,
+      "ra": 4.0,
+      "transplant": 2.0,
+      "hlh": 2.0,
+      "castleman": 2.0,
+      "crs": 4.0,
+      "covid": 4.0
+    },
+    "phase4_mesh": [
+      "Arthritis, Juvenile",
+      "Arthritis, Rheumatoid",
+      "Scleroderma, Systemic",
+      "Immune System Diseases",
+      "Giant Cell Arteritis",
+      "Severe Acute Respiratory Syndrome",
+      "Cytokine Release Syndrome",
+      "COVID-19"
+    ],
+    "literature": [
+      {
+        "pmid": "18358926",
+        "context": "ra",
+        "title": "Effect of interleukin-6 receptor inhibition with tocilizumab in patients with rheumatoid arthritis (OPTION study): a double-blind, placebo-controlled, randomised trial."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL6",
+        "relation": "direct_receptor",
+        "claim": "block_receptor",
+        "target_symbol": "IL6R",
+        "target_chembl_id": "CHEMBL2364155",
+        "action": "Interleukin-6 receptor alpha subunit inhibitor",
+        "id": "tocilizumab:IL6:direct_receptor"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "gi_perforation",
+      "lipid_increase",
+      "hepatic_enzymes"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630",
+      "hsa05323"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "tofacitinib",
+    "name": "Tofacitinib",
+    "chembl_id": "CHEMBL221959",
+    "drugbank_id": "DB08895",
+    "kegg_drug": null,
+    "pubchem_cid": "9926791",
+    "stitch_cid": "9926791",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch",
+      "pmid"
+    ],
+    "indications": {
+      "ra": 3.0,
+      "psa": 3.0,
+      "ibd": 3.0,
+      "sjia": 3.0,
+      "psoriasis": 3.0,
+      "sle": 1.0
+    },
+    "phase4_mesh": [],
+    "literature": [
+      {
+        "pmid": "22873531",
+        "context": "ra",
+        "title": "Tofacitinib or adalimumab versus placebo in rheumatoid arthritis."
+      },
+      {
+        "pmid": "35081280",
+        "context": "ra",
+        "title": "Cardiovascular and Cancer Risk with Tofacitinib in Rheumatoid Arthritis."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK",
+        "target_chembl_id": "CHEMBL2363062",
+        "action": "Janus Kinase (JAK) inhibitor",
+        "id": "tofacitinib:JAK:jak"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "zoster",
+      "mace_warning",
+      "malignancy_warning",
+      "thrombosis_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "tralokinumab",
+    "name": "Tralokinumab",
+    "chembl_id": "CHEMBL1743081",
+    "drugbank_id": "DB12169",
+    "kegg_drug": "D09979",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg"
+    ],
+    "indications": {
+      "ibd": 2.0,
+      "ad": 4.0,
+      "asthma": 3.0
+    },
+    "phase4_mesh": [
+      "Dermatitis, Atopic",
+      "Eczema"
+    ],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": "IL13",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL13",
+        "target_chembl_id": "CHEMBL3580486",
+        "action": "Interleukin-13 inhibitor",
+        "id": "tralokinumab:IL13:direct_ligand"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04658",
+      "hsa05310"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "upadacitinib",
+    "name": "Upadacitinib",
+    "chembl_id": "CHEMBL3622821",
+    "drugbank_id": "DB15091",
+    "kegg_drug": null,
+    "pubchem_cid": "58557659",
+    "stitch_cid": "58557659",
+    "molecule_type": "Small molecule",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "stitch"
+    ],
+    "indications": {
+      "ad": 3.0,
+      "ibd": 3.0,
+      "psa": 3.0,
+      "sjia": 3.0,
+      "ra": 3.0,
+      "sle": 2.0
+    },
+    "phase4_mesh": [],
+    "literature": [],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "TYK2",
+        "target_chembl_id": "CHEMBL3553",
+        "action": "Tyrosine-protein kinase TYK2 inhibitor",
+        "id": "upadacitinib:TYK2:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK3",
+        "target_chembl_id": "CHEMBL2148",
+        "action": "Tyrosine-protein kinase JAK3 inhibitor",
+        "id": "upadacitinib:JAK3:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK2",
+        "target_chembl_id": "CHEMBL2971",
+        "action": "Tyrosine-protein kinase JAK2 inhibitor",
+        "id": "upadacitinib:JAK2:jak"
+      },
+      {
+        "cytokine": null,
+        "relation": "jak",
+        "claim": "jak_inhibit",
+        "target_symbol": "JAK1",
+        "target_chembl_id": "CHEMBL2835",
+        "action": "Tyrosine-protein kinase JAK1 inhibitor",
+        "id": "upadacitinib:JAK1:jak"
+      }
+    ],
+    "safety_flags": [
+      "serious_infection",
+      "zoster",
+      "mace_warning",
+      "malignancy_warning",
+      "thrombosis_warning"
+    ],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04630"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "ustekinumab",
+    "name": "Ustekinumab",
+    "chembl_id": "CHEMBL1201835",
+    "drugbank_id": "DB05679",
+    "kegg_drug": "D09214",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "ad": 2.0,
+      "psoriasis": 4.0,
+      "ibd": 4.0,
+      "psa": 4.0,
+      "ra": 2.0,
+      "transplant": 2.0,
+      "sjia": 3.0,
+      "sle": 3.0
+    },
+    "phase4_mesh": [
+      "Psoriasis",
+      "Crohn Disease",
+      "Arthritis, Psoriatic",
+      "Immune System Diseases",
+      "Colitis, Ulcerative"
+    ],
+    "literature": [
+      {
+        "pmid": "18486739",
+        "context": "psoriasis",
+        "title": "Efficacy and safety of ustekinumab, a human interleukin-12/23 monoclonal antibody, in patients with psoriasis: 76-week results from a randomised, double-blind, placebo-controlled trial (PHOENIX 1)."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": "IL12",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL12B",
+        "target_chembl_id": "CHEMBL2364153",
+        "action": "Interleukin-12 inhibitor",
+        "id": "ustekinumab:IL12:direct_ligand"
+      },
+      {
+        "cytokine": "IL23",
+        "relation": "direct_ligand",
+        "claim": "neutralize_ligand",
+        "target_symbol": "IL23A",
+        "target_chembl_id": "CHEMBL2364154",
+        "action": "Interleukin-23 inhibitor",
+        "id": "ustekinumab:IL23:direct_ligand"
+      }
+    ],
+    "safety_flags": [],
+    "kegg_pathways": [
+      "hsa04060",
+      "hsa04657",
+      "hsa04659"
+    ],
+    "retrieved": "2026-12-02"
+  },
+  {
+    "id": "vedolizumab",
+    "name": "Vedolizumab",
+    "chembl_id": "CHEMBL1743087",
+    "drugbank_id": "DB09033",
+    "kegg_drug": "D08083",
+    "pubchem_cid": null,
+    "stitch_cid": null,
+    "molecule_type": "Antibody",
+    "sources": [
+      "chembl",
+      "drugbank",
+      "kegg",
+      "pmid"
+    ],
+    "indications": {
+      "ibd": 4.0
+    },
+    "phase4_mesh": [
+      "Crohn Disease",
+      "Colitis, Ulcerative"
+    ],
+    "literature": [
+      {
+        "pmid": "23964932",
+        "context": "ibd",
+        "title": "Vedolizumab as induction and maintenance therapy for ulcerative colitis."
+      }
+    ],
+    "edges": [
+      {
+        "cytokine": null,
+        "relation": "trafficking",
+        "claim": "trafficking",
+        "target_symbol": "ITGA4_ITGB7",
+        "target_chembl_id": "CHEMBL2095184",
+        "action": "Integrin alpha-4/beta-7 inhibitor",
+        "id": "vedolizumab:ITGA4_ITGB7:trafficking"
+      }
+    ],
+    "safety_flags": [
+      "enteric_infection",
+      "infusion_reaction"
+    ],
+    "kegg_pathways": [
+      "hsa04060"
+    ],
+    "retrieved": "2026-12-02"
+  }
+]

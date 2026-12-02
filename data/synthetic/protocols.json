@@ -1,0 +1,2282 @@
+[
+  {
+    "synthetic_id": "SYN-0000",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0000",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0001",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0001",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0002",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0002",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0003",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0003",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0004",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0004",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0005",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0005",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0006",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0006",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0007",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0007",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0008",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0008",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0009",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0009",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0010",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0010",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0011",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0011",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0012",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0012",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0013",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0013",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0014",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0014",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0015",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0015",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0016",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0016",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0017",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0017",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0018",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0018",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0019",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0019",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0020",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0020",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0021",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0021",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0022",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0022",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0023",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0023",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0024",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0024",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0025",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0025",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0026",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0026",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0027",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0027",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0028",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0028",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0029",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0029",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0030",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0030",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0031",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0031",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0032",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0032",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0033",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0033",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0034",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0034",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0035",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0035",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0036",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0036",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0037",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0037",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0038",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0038",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0039",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0039",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0040",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0040",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0041",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0041",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0042",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0042",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0043",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0043",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0044",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0044",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0045",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0045",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0046",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0046",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0047",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0047",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0048",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0048",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0049",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0049",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0050",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0050",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0051",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0051",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0052",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0052",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0053",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0053",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0054",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0054",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0055",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0055",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0056",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0056",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0057",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0057",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0058",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0058",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0059",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0059",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0060",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0060",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0061",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0061",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0062",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0062",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0063",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0063",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0064",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0064",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0065",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0065",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0066",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0066",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0067",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0067",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0068",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0068",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0069",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0069",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0070",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0070",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0071",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0071",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0072",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0072",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0073",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0073",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0074",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0074",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0075",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0075",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0076",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0076",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0077",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0077",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0078",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0078",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0079",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0079",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0080",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0080",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0081",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0081",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0082",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0082",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0083",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0083",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0084",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0084",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0085",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0085",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0086",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0086",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0087",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0087",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0088",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0088",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0089",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0089",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0090",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0090",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0091",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0091",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0092",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0092",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0093",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0093",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0094",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0094",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0095",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0095",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0096",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0096",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0097",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0097",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0098",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0098",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0099",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0099",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0100",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0100",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0101",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0101",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0102",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0102",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0103",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0103",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0104",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0104",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0105",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0105",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0106",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0106",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0107",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0107",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0108",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0108",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0109",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0109",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0110",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0110",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0111",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0111",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0112",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0112",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0113",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0113",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0114",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0114",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0115",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0115",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0116",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0116",
+      "drug_id": "tocilizumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "block_receptor",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0117",
+    "rubric": "listed",
+    "protocol": {
+      "title": "listed-0117",
+      "drug_id": "adalimumab",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0118",
+    "rubric": "off",
+    "protocol": {
+      "title": "off-0118",
+      "drug_id": "vedolizumab",
+      "disease": "ibd",
+      "species": "human",
+      "mechanism_claim": "neutralize_ligand",
+      "primary_node": "TNF",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  },
+  {
+    "synthetic_id": "SYN-0119",
+    "rubric": "weak",
+    "protocol": {
+      "title": "weak-0119",
+      "drug_id": "aspirin",
+      "disease": "ra",
+      "species": "human",
+      "mechanism_claim": "cox_inhibit",
+      "primary_node": "IL6",
+      "primary_readout": "signaling",
+      "claimed_direction": "down",
+      "hypothesis": "synthetic protocol for schema coverage of the placed snapshot",
+      "analysis_plan": "mapper ode safety",
+      "primary_endpoint": "band",
+      "population": "synthetic",
+      "comparator": "baseline"
+    }
+  }
+]

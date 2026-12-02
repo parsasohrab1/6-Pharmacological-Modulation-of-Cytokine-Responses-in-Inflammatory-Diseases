@@ -1,0 +1,32 @@
+{
+  "engine": "pharmacytosim-ode",
+  "engine_version": "1.0.0",
+  "occupancy_antibody": 0.85,
+  "occupancy_jak": 0.72,
+  "occupancy_glucocorticoid": 0.75,
+  "occupancy_cox": 0.8,
+  "occupancy_other": 0.65,
+  "down_max": -0.2,
+  "up_min": 0.2,
+  "high_abs": 0.25,
+  "hop_abs": 0.25,
+  "moderate_abs": 0.12,
+  "il6r_clearance": 0.62,
+  "receptor_clearance": 0.22,
+  "cox_coupling": 0.08,
+  "mtx_coupling": 0.48,
+  "dhodh_coupling": 0.22,
+  "tlr_ifna": 0.5,
+  "tlr_il6": 0.12,
+  "calcineurin_coupling": 0.42,
+  "costim_coupling": 0.55,
+  "bcell_coupling": 0.12,
+  "azathioprine_coupling": 0.08,
+  "basal": 0.45,
+  "decay": 1.0,
+  "ensemble": [
+    0.85,
+    1.0,
+    1.15
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "protocols": 120,
+  "bands": {
+    "high": 60,
+    "low": 60
+  },
+  "note": "rubric is an independent label, not the engine band"
+}
